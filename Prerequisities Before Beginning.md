@@ -9,6 +9,8 @@ Once it's installed, boot the game up and let the launcher load default values
 
 It is highly recommended, if at all, required for you to install Fallout 4 outside of your C: drive and somewhere on another drive like an SSD or M.2. This will substantially help in load times, file redundancy and generally good practices.
 
+---
+
 ### Installing the Modlist via Wabbajack
 
 Now that you've performed a clean install for Fallout 4 and generated all of the necessary files, it's time to install the modlist itself.
@@ -27,11 +29,15 @@ Wabbajack (Make This)
 
 Now, launch Wabbajack and download the Wabbajack file from the Files tab on Nexus and click the Install From Drive button in Wabbajack. Locate the Wabbajack file and click open. Choose the install location inside of the Modlists folder you created above earlier. You can specify the download location for the wabbajack mods to install to another location if you choose. Once finished, hit the button to the right and it will begin downloading everything needed.
 
+---
+
 ### Changing INI Core Count Variable
 
 There is a core count variable called `iNumHWThreads=6` set within the **Fallout4Custom.ini** file under the `[General]` section. Change this value to the amount of PHYSICAL cores your have, I.E. if it's a 6 Core 12 Thread CPU, you set the value to 6 and not 12. 
 
 This can help accelerate script loading as well as rendering assets needed rendered from the GPU, allowing for more optimal performance.
+
+---
 
 ### Optimizing INIs to Your Hardware
 
@@ -67,7 +73,9 @@ iTextureUpgradeDistance1=2400
 sStartingConsoleCommand=bat stealth;bat godrays;bat cl
 ```
 
-### Enabling/Disabling Optional Mods
+---
+
+### Enabling/Disabling Mods
 
 Some mods within this modlist aren't entirely required, but recommended to fit with the modlist style. However, if these mods don't fit your needs or wants, you can simply disable them.
 
@@ -81,13 +89,13 @@ Find below the list of optional mods you can disable below:
 - Thaylar's Armor and Clothing Enhanced
 - Uneducated Shooter (Disable within Mod Organizer)
 
-#### Installing Fallout 4 HD Overhaul by Luxor
+#### Installing Fallout 4 HD Overhaul by Luxor [Optional]
 
 As many of you know, FO4HD Overhaul is an extremely large and ambitious project by Luxor providing retextures of ***EVERY*** item in the game, from caps to skyscrapers. Of course, the download size, requirements to run it, and sheer overhaul from this mod may not suit everyones wants or needs. For this reason, as of Version 1.2.0 of the modlist, I've excluded it as a separate step of installation for the Modlist.
 
 With the Modlist, comes pregenerated LOD files for the current state of the Modlist. If you plan on installing FO4HD Overhaul, you will have to, instead run and generate new LOD files for it.
 
-After you've succesfully downloaded and installed the Modlist, install any of the FO4HD Overhaul files you wish to use. This can be down easily by preemptively seting the Download location during the Wabbajack Modlist installation to a folder where the archives are already present, with meta data files, or by simply dragging and dropping those archives into the Downloads tab of Mod Organizer.
+After you've succesfully downloaded and installed the Modlist, install any of the FO4HD Overhaul files you wish to use. This can be done easily by preemptively seting the Download location during the Wabbajack Modlist installation to a folder where the archives are already present, with meta data files, or by simply dragging and dropping those archives into the Downloads tab of Mod Organizer.
 
 ##### Generating LOD Files
 
@@ -97,6 +105,17 @@ After you've succesfully downloaded and installed the Modlist, install any of th
 4. In Luxor's LOD Generation Guide, thank you Luxor, match your LOD Generation settings to the ones provided on the [Nexus Page](https://www.nexusmods.com/fallout4/mods/49362)
 5. Once everything's ready to go, hit Generate. Give or take about 30 minutes to complete the generation.
 6. Now close the program, and in your Overwrite folder, drag and drop the Textures and Meshes folder into the LODGeneration mod folder.
+
+#### Installing ShadowBoost
+
+ShadowBoost is a method of maintaining decent quality shadows with dynamic rendered distances to preserve framerate at a specified target. For this reason, we will be using it in our modlist. In the Modlist, I provide an already created ASI file for the Modlist so you don't have to, all you have to do is install the mod.
+
+1. Visit the [ShadowBoost website](http://www.dev-c.com/fallout4/shadowboost/), and in the box at the bottom, click the Download button.
+2. In your Mod Organizer, drag and drop the archive into the Downloads tab.
+3. Install the mod, and at the popup for the incorrect Data folder structure screen, right-click on the `<data directory>` and click **Create new directory**. Name it Root
+4. Drag and drop the files bin folder into the Root folder. Click okay and agree on the next screen.
+
+---
 
 ### Building Root Directory Files
 

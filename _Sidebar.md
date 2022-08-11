@@ -25,3 +25,8 @@
 - [Enabling/Disabling Optional Mods](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#enablingdisabling-optional-mods)
   - [Installing Fallout 4 HD Overhaul by Luxor](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#installing-fallout-4-hd-overhaul-by-luxor)
     - [Generating LOD Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#generating-lod-files)
+
+## [In-Game Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings)
+
+- [MCM Settings Manager](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#mcm-settings-manager)
+- [Custom HUD Replacer](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#custom-hud-replacer)

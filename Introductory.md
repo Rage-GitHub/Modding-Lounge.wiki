@@ -1,5 +1,3 @@
-# Welcome to Atomic Warfare
-
 Atomic Warfare is a comprehensive modlist that focuses on improving over the Vanilla Fallout 4 with better mechanics, additional content to explore, and an overall immersive experience.
 
 For support and live chat, visit my [personal Discord](http://discord.gg/fEBJYFnKsp). You can also find me actively messaging and maintaining more information there about the modlist and other mods I have available.

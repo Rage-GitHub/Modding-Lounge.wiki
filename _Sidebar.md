@@ -25,7 +25,7 @@
 - [Enabling/Disabling Optional Mods](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#enablingdisabling-optional-mods)
   - [Installing Fallout 4 HD Overhaul by Luxor](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#installing-fallout-4-hd-overhaul-by-luxor)
     - [Generating LOD Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#generating-lod-files)
-- [Building Root Directory Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#building-root-directory-files)
+- [Building Root Directory Files [Important!]](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#building-root-directory-files)
 
 ## [In-Game Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings)
 

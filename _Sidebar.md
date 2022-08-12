@@ -1,9 +1,10 @@
 # Atomic Warfare Wiki
 
-## [Main Takeaways](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#main-takeaways)
+## [Welcome to Atomic Warfare](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#welcome-to-atomic-warfare)
 
-- [Quests and Adventures](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#quests-and-adventures)
-- [Noticeable Features](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#noticeable-features)
+- [Main Takeaways](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#main-takeaways)
+  - [Quests and Adventures](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#quests-and-adventures)
+  - [Noticeable Features](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#noticeable-features)
 
 ## [Hardware Specifications](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Hardware-Specifications)
 

@@ -32,3 +32,5 @@
 
 - [MCM Settings Manager](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#mcm-settings-manager)
 - [Custom HUD Replacer](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#custom-hud-replacer)
+
+### [Changelogs](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Changelogs)

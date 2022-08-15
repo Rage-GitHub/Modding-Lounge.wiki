@@ -4,6 +4,20 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ## Changelogs
 
+### Version 1.3.0
+
+- ADDED MAIM in replacement to Wasteland Ballistics, An76 and other combat mods
+- ADDED Custom Mod/Addon called Artifice Crafting, a new method to crafting items such as weapons and armor
+- ADDED Condition Boy to work in conjunction with MAIM
+- ADDED SCOURGE and it's patches for a more balanced and fair NPC skill distribution system
+- ADDED FO4 Hotkeys and MCM Hotkeys to assign custom hotkey actions such as lowering a weapon
+- ADDED Damn Apocalypse and it's modules, except combat for a more harser and challenging survival experience
+- ADDED Campsite for an alternative to camping from An76
+- ADDED Survival Configuration Menu to fine tune the survival mode aspects
+- ADDED Hunter of the Commonwealth in replacement of Mutant Menagerie for a more simplified hunting experience
+- ADDED Better Power Armor - Redux to make PA more tankier and worth the risk of acquiring
+- FIXED Various issues throughout modlist, and implemented some patching in the modlist patch
+
 ### Version 1.2.1
 
 - ADDED Dual .44 Magnums by neeher

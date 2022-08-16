@@ -1,0 +1,35 @@
+# Important Notes After Installation
+
+Below is a defined list of notes and information you need to know once you've successfully installed and launched the Modlist. The modlist is a huge one at that, and has a lot of settings to make changes to the game in aa specific way. Thanks to MCM Settings Manager by m8r98a4f2, Modlists can now ship their predefined settings for various mods in the MCM by the click of a button.
+
+## Mod Organizer Executables
+
+With the Modlist, comes executables shipped from the development side for my own personal use. I am not going to obligate myself to removing and readding them every update, so please simply ignore them. A **F4SE** executable should automatically be created for you and added at the bottom of the list.
+
+Do not use the other executables, unless you plan on changing the paths to the appropriate locations on your system.
+
+## Updating The Modlist
+
+If and when an update is released for the Modlist, you can simply overwrite the same directory to where you first installed the Modlist. Simply download the latest version, install through Wabbajack and set the installation location to the current directory for the Modlist.
+
+Note that doing this will overwrite any changes you have made to mods, any additional mods you've added, and any files generally made by you. If you would like to save these files, simply create a folder elsewhere and save all of the mods, configs, and files you wish to keep in that folder and re-add them every time.
+
+Unfortunately
+
+## In-Game MCM Settings
+
+With the Modlist, comes various tweaks and edits to fit the Modlist in the style it is trying to achieve. For this reason, I recommend enabling the provided settings preset in the MCM Settings Manager in-game.
+
+However, some things can be changed to your likings if you are not satisfied with them. These things are:
+
+- SCOURGE Stat values, I.E. health pools, damage resistances, etc.
+  - However, these are precisely tweaked to work in favor of MAIM for a more appropriate combat scenario. Change appropriately.
+- Advanced Needs 76
+  - Some systems, such as the Needs and Hygiene systems will need to be manually enabled due to MCM Settings Manager not being able to save the state of the toggle. Simply go through and toggle on whichever systems you wish to have.
+  - Many of the changes in the mod are there to enable survival-like elements without the need of Survival. However if you are not a fan of survival mode nor wish for micromanaging certain things such as dental needs, you can disable them completely.
+  - Leave the Combat mode option set to off as it will conflict with MAIM if enabled and stack bleeding and damage multipliers, causing in an extremely fast death.
+  - The damage multiplier may be used, but I recommend avoiding it as the changes through MAIM and SCOURCE are already enough to balance the side of damage.
+- Crime and Punishment
+  - If you are not pleased with the systems provided by this mod, you can completely disable it in your own personal preferences. Systems like the surrendering may become obtrusive in your gameplay if you are not willing to continuously deal with surrendered enemies.
+
+Everything else within MCM can be configured as you please, but do note that if you improperly make a edit and it breaks something I can not help you on that.

@@ -4,6 +4,48 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ## Changelogs
 
+### Version 1.4.0
+
+#### Gameplay
+
+- ADDED Diacute's Backpack Rebalances
+
+#### Animations
+
+- ADDED Right-Handed Lever Action Replacer
+- ADDED Nuka World AK Replacer
+- ADDED Double Barrel Shotgun Reload
+- ADDED Thompson SMG Replacer
+- ADDED 10mm Animations
+- ADDED Combat Rifle/Shotgun Replacer
+
+#### Weapons/Armor
+
+- ADDED A Bundle of Tape
+- ADDED American 180
+- ADDED Makeshift Shotgun
+- REMOVED All A Unique Weapons Concept mods by Pigness
+
+#### Textures/Meshes
+
+- ADDED HD LOD Textures (Alternative to FO4HD Overhaul LOD Textures)
+- ADDED Weston Water LOD
+
+#### Patches
+
+- ADDED Damn Apocalypse Patches for various mods
+
+#### Modlist Changes
+
+- FIXED Various issues in Modlist
+  - Item Sorter Patch not being included in correctly
+  - Executables and directories not available
+  - Crashing after exiting Character Creation menu (Not the white flashbang after exiting, still looking into that)
+- CHANGED MCM Settings to include a non-editable preset, meaning you can not accidentally apply changes you've made over it.
+- CHANGED Various MCM Settings to better fit the Modlist in an ideal way that's not too unbearable.
+
+---
+
 ### Version 1.3.0
 
 - ADDED MAIM in replacement to Wasteland Ballistics, An76 and other combat mods
@@ -11,12 +53,14 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - ADDED Condition Boy to work in conjunction with MAIM
 - ADDED SCOURGE and it's patches for a more balanced and fair NPC skill distribution system
 - ADDED FO4 Hotkeys and MCM Hotkeys to assign custom hotkey actions such as lowering a weapon
-- ADDED Damn Apocalypse and it's modules, except combat for a more harser and challenging survival experience
+- ADDED Damn Apocalypse and it's modules, except combat for a more harsher and challenging survival experience
 - ADDED Campsite for an alternative to camping from An76
 - ADDED Survival Configuration Menu to fine tune the survival mode aspects
 - ADDED Hunter of the Commonwealth in replacement of Mutant Menagerie for a more simplified hunting experience
 - ADDED Better Power Armor - Redux to make PA more tankier and worth the risk of acquiring
 - FIXED Various issues throughout modlist, and implemented some patching in the modlist patch
+
+---
 
 ### Version 1.2.1
 
@@ -38,6 +82,8 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - FIXED Pineneedle Rest overwriting Start Me Up Nuka World Patch
 - FIXED UFO4P changes not being carried over for AO_Companion_Bar quest
 - REMOVED Executables from Mod Organizer executable list to prevent users from launching broken executables
+
+---
 
 ### Version 1.2.0
 

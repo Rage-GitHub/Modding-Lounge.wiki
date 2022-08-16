@@ -28,9 +28,11 @@
     - [Generating LOD Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#generating-lod-files)
 - [Building Root Directory Files [Important!]](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#building-root-directory-files-important)
 
-## [In-Game Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings)
+## [Post Installation](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation)
 
-- [MCM Settings Manager](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#mcm-settings-manager)
-- [Custom HUD Replacer](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/In-Game-Settings#custom-hud-replacer)
+- [Mod Organizer Executables](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#mod-organizer-executables)
+- [Updating The Modlist](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#updating-the-modlist)
+- [In-Game MCM Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#in-game-mcm-settings)
+  - [Custom HUD Replacer](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#custom-hud-replacer)
 
 ### [Changelogs](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Changelogs)

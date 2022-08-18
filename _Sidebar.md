@@ -32,7 +32,7 @@
 
 - [Mod Organizer Executables](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#mod-organizer-executables)
 - [Updating The Modlist](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#updating-the-modlist)
-- [In-Game MCM Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#in-game-mcm-settings)
+- [In-Game Settings](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#in-game-settings)
   - [Custom HUD Replacer](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation#custom-hud-replacer)
 
 ### [Changelogs](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Changelogs)

@@ -4,6 +4,33 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ## Changelogs
 
+### Version 1.4.1
+
+#### Notes
+
+No new save game is necessary upon updating the Modlist. Only change the MCM settings and add the additional mods.
+
+#### Gameplay
+
+- ADDED Gas Masks of the Wasteland
+- ADDED Be Exceptional
+
+#### Animations
+
+- CHANGED asXas Right-handed hunting rifle with Wardaddy's Right-handed hunting rifle
+
+#### Patches
+
+- ADDED Point Lookout patch for Damn Apocalypse
+- ADDED Miami Misadventures patch for Damn Apocalypse
+
+#### Modlist Changes
+
+- ADDED Latest changes of Artifice Crafting
+- FIXED Some Modlist patch changes to better fit the Modlist
+
+---
+
 ### Version 1.4.0
 
 #### Gameplay

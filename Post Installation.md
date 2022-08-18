@@ -16,7 +16,9 @@ Note that doing this will overwrite any changes you have made to mods, any addit
 
 Unfortunately
 
-## In-Game MCM Settings
+## In-Game Settings
+
+### MCM Settings
 
 With the Modlist, comes various tweaks and edits to fit the Modlist in the style it is trying to achieve. For this reason, I recommend enabling the provided settings preset in the MCM Settings Manager in-game.
 
@@ -35,6 +37,8 @@ However, some things can be changed to your likings if you are not satisfied wit
   - The damage multiplier may be used, but I recommend avoiding it as the changes through MAIM and SCOURCE are already enough to balance the side of damage.
 - Crime and Punishment
   - If you are not pleased with the systems provided by this mod, you can completely disable it in your own personal preferences. Systems like the surrendering may become obtrusive in your gameplay if you are not willing to continuously deal with surrendered enemies.
+- Gas Masks of the Wasteland
+  - The settings provided for Gas Masks of the Wasteland are offered for a semi-hardcore playthrough, providing a fair and balanced system of radiation poisoning for anyone. It has been configured specifically to fit along side the effects and challenges of becoming a ghoul, allowing for more dynamic opportunities to protect yourself against radiation hazards.
 
 Everything else within MCM can be configured as you please, but do note that if you improperly make a edit and it breaks something I can not help you on that.
 

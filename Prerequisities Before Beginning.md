@@ -70,7 +70,7 @@ iTextureDegradeDistance0=1600
 iTextureDegradeDistance1=3000
 iTextureUpgradeDistance0=1200
 iTextureUpgradeDistance1=2400
-sStartingConsoleCommand=bat stealth;bat godrays;bat cl
+sStartingConsoleCommand=bat godrays;bat cl
 ```
 
 ## Enabling/Disabling Mods

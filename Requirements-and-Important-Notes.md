@@ -4,7 +4,7 @@
 - All Fallout 4 DLC
 - [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737/?tab=files)
 - [FO4LODGen](https://mega.nz/file/sYJDgagK#gmJfih8eOrOflHVhvAhvoC9k93irpNJKEB_tvG_zpSI)
-- [BethINI](https://www.nexusmods.com/fallout4/mods/2737/?tab=files)
+- [BethINI](https://www.nexusmods.com/fallout4/mods/67?tab=files)
 
 ## Other Things to Note
 

@@ -33,6 +33,19 @@ Wabbajack (Make This)
 
 Now, launch Wabbajack and download the Wabbajack file from the Files tab on Nexus and click the Install From Drive button in Wabbajack. Locate the Wabbajack file and click open. Choose the install location inside of the Modlists folder you created above earlier. You can specify the download location for the wabbajack mods to install to another location if you choose. Once finished, hit the button to the right and it will begin downloading everything needed.
 
+### Building Root Files
+
+The Modlist contains all of the necessary files for Skyrim SE to function with root files, such as SKSE, ENBSeries, etc.
+
+It is ***REQUIRED*** that you build these root files before proceeding, otherwise issues may arise once you start to try and play.
+
+1. Inside of the Modlist Mod Organizer installation, click the Puzzle Piece dropdown and click Root Builder.
+2. In the list for Root Builder, click the Build button.
+
+  ![Root Builder](https://cdn.discordapp.com/attachments/1006009070953713755/1011807258704879726/unknown.png)
+
+Any time you are finished running this Modlist and wish to switch to another one of the same game type, simply come back to this menu and click Clear.
+
 ## Changing INI Core Count Variable
 
 There is a core count variable called `iNumHWThreads=6` set within the **Fallout4Custom.ini** file under the `[General]` section. Change this value to the amount of PHYSICAL cores your have, I.E. if it's a 6 Core 12 Thread CPU, you set the value to 6 and not 12. 
@@ -112,13 +125,3 @@ ShadowBoost is a method of maintaining decent quality shadows with dynamic rende
 2. In your Mod Organizer, drag and drop the archive into the Downloads tab.
 3. Install the mod, and at the popup for the incorrect Data folder structure screen, right-click on the `<data directory>` and click **Create new directory**. Name it Root
 4. Drag and drop the files bin folder into the Root folder. Click okay and agree on the next screen.
-
-## Building Root Directory Files [Important!]
-
-Shipped with the Modlist is a plugin called Rootbuilder to maintain and store all Root files such as F4SE and ENB within the Mod Organizer file system without even having to install a single thing.
-
-For this reason, every instance (Or Computer) has a different setup and requires this to be run before deploying and launching the game.
-
-1. In Mod Organizer, click the Plugins dropdown (The puzzle piece), open the Root Builder dropdown and select Root Builder.
-2. If there is currently a build, it will show three buttons lit up. Hit the **- Clear** button.
-3. After that, click the **Build** button and then the **Sync** button. This will build the files to your game installation.

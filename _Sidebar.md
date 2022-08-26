@@ -23,12 +23,12 @@ Find all of the information regarding the Modlist below.
 
 - [Cleaning Game Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#cleaning-game-files)
 - [Installing the Modlist via Wabbajack](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#installing-the-modlist-via-wabbajack)
+- [Building Root Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#building-root-files)
 - [Changing INI Core Count Variable](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#changing-ini-core-count-variable)
 - [Optimizing INIs to Your Hardware](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#optimizing-inis-to-your-hardware)
 - [Enabling/Disabling Optional Mods](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#enablingdisabling-optional-mods)
   - [Installing Fallout 4 HD Overhaul by Luxor](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#installing-fallout-4-hd-overhaul-by-luxor)
     - [Generating LOD Files](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#generating-lod-files)
-- [Building Root Directory Files [Important!]](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Prerequisities-Before-Beginning#building-root-directory-files-important)
 
 ## [Post Installation](https://github.com/Rage-GitHub/Atomic-Warfare/wiki/Post-Installation)
 

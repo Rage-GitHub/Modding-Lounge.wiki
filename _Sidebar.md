@@ -1,4 +1,6 @@
-# Atomic Warfare Wiki
+# Table of Contents
+
+Find all of the information regarding the Modlist below.
 
 ## [Welcome to Atomic Warfare](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#welcome-to-atomic-warfare)
 

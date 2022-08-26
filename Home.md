@@ -1,3 +1,9 @@
+# Notice
+
+I'm temporarily putting the Modlist in a early-beta stage for now while more features are fleshed out. I am very busy and get very exhausted while working on this and other projects, with a full-time job. So for now, this modlist is a WIP/Early Access and will be until I feel comfortable with it being as a fully functional list.
+
+Any changes made to the list are not permanent and you should not make a persistent playthrough with this, as this list is simply for trying things out and getting a feel for how it will be in the future.
+
 # Welcome to Atomic Warfare
 
 Atomic Warfare is a comprehensive modlist that focuses on improving over the Vanilla Fallout 4 with better mechanics, additional content to explore, and an overall immersive experience.

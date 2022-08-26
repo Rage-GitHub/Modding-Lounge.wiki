@@ -35,7 +35,7 @@ Now, launch Wabbajack and download the Wabbajack file from the Files tab on Nexu
 
 ### Building Root Files
 
-The Modlist contains all of the necessary files for Skyrim SE to function with root files, such as SKSE, ENBSeries, etc.
+The Modlist contains all of the necessary files for Fallout 4 to function with root files, such as F4SE, ENBSeries, etc.
 
 It is ***REQUIRED*** that you build these root files before proceeding, otherwise issues may arise once you start to try and play.
 

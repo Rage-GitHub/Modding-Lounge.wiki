@@ -4,7 +4,49 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ## Changelogs
 
-### Version 1.4.1
+### Version 1.5.0
+
+#### Release Date
+
+> 9/1/2022
+
+#### Notes
+
+> No new save is required for this update.
+
+#### Source Engine
+
+- ADDED Shadow Boost
+
+#### Fast Starts & Frameworks
+
+- UPDATED Start Me Up Redux
+- UPDATED Baka Framework
+
+#### New Weapons, Armor, Clothing
+
+- ADDED NZ-41
+- ADDED 12.7mm SMG
+- ADDED Recharger Gun
+- UPDATED Lore Friendly 5.56 Collection
+- REMOVED Stealth Pack
+
+#### Quest & Exterior World Edits
+
+- ADDED Roadside Pines Motel
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED Cinematic Lensflares
+
+#### HUD & DEF_UI Mods
+
+- ADDED HUDCaps
+
+---
+
+<details>
+<summary>Version 1.4.1</summary>
 
 #### Notes
 
@@ -29,9 +71,10 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - ADDED Latest changes of Artifice Crafting
 - FIXED Some Modlist patch changes to better fit the Modlist
 
----
+</details>
 
-### Version 1.4.0
+<details>
+<summary>Version 1.4.0</summary>
 
 #### Gameplay
 
@@ -71,9 +114,10 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - CHANGED MCM Settings to include a non-editable preset, meaning you can not accidentally apply changes you've made over it.
 - CHANGED Various MCM Settings to better fit the Modlist in an ideal way that's not too unbearable.
 
----
+</details>
 
-### Version 1.3.0
+<details>
+<summary>Version 1.3.0</summary>
 
 - ADDED MAIM in replacement to Wasteland Ballistics, An76 and other combat mods
 - ADDED Custom Mod/Addon called Artifice Crafting, a new method to crafting items such as weapons and armor
@@ -87,9 +131,10 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - ADDED Better Power Armor - Redux to make PA more tankier and worth the risk of acquiring
 - FIXED Various issues throughout modlist, and implemented some patching in the modlist patch
 
----
+</details>
 
-### Version 1.2.1
+<details>
+<summary>Version 1.2.1</summary>
 
 - ADDED Dual .44 Magnums by neeher
 - ADDED Juger Pistols by neeher
@@ -110,9 +155,10 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - FIXED UFO4P changes not being carried over for AO_Companion_Bar quest
 - REMOVED Executables from Mod Organizer executable list to prevent users from launching broken executables
 
----
+</details>
 
-### Version 1.2.0
+<details>
+<summary>Version 1.2.0</summary>
 
 - ADDED ShadowBoost
 - ADDED Jamaica Plain Pathfinding Fix
@@ -129,3 +175,5 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - FIXED Missing textures in Concord Museum
 - FIXED Potentially removed stuttering and FPS spikes
 - FIXED Inability to launch Fallout 4 Script Extender
+
+</details>

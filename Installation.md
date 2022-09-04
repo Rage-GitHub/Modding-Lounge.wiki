@@ -1,29 +1,49 @@
-# Thorough Instructions Before Beginning
+Installation for the Wabbajack Modlist is pretty straightforward and simple, as most of the necessary mods and files are included within the installation process of the Modlist.
 
-Below is a comprehensive list of information you are required to follow/read while operating with this Modlist. Much of the information provided goes over setting up the Modlist efficientily and safely without any hiccups.
+# Preparing Game Installation
 
-If you skip over any of these instructions, support for any issues you come across in the future while operating this Modlist may not be available.
+Thanks to the method that is used within this Modlist, there's not much you need to do to prepare your game other than having a clean game installation.
 
-## Cleaning Game Files
+The way this Modlist manages direct root game files and mod files is by implementing a plugin for Mod Organizer called Root Builder, which directly injects any files that are meant to be inside of the Root folder such as ENBSeries. Further instructions can be found down below.
 
-Modlists from Wabbajack generally require a clean installation of Fallout 4 and no mods installed whatsoever. For this reason, before you install anything, perform a clean installation of Fallout 4. To do so, follow these steps:
+### Cleaning Game Files
 
-Locate your games directory, right-click the game folder and hit delete
-Navigate to Documents > MyGames and delete the Fallout4 folder
-Go back to your launcher, then reinstall Fallout 4.
-Once it's installed, boot the game up and let the launcher load default values
+1. Begin by (re)installing Fallout 4, with all of the DLC.
+2. After that, locate your MyGames Fallout4 folder and delete all of the provided INIs inside of there.
+    1. You can ignore this if you have other Modlists and instead make the INIs profile-specific
+3. Launch the game via the Steam launcher to generate new INI files.
 
-It is highly recommended, if at all, required for you to install Fallout 4 outside of your C: drive and somewhere on another drive like an SSD or M.2. This will substantially help in load times, file redundancy and generally good practices.
+### Concerns for Default Game FIles
 
-## Installing the Modlist via Wabbajack
+As many of you may be aware, many Wabbajack Modlists utilize a feature called Stock Game that prevents Modlists from overwriting the main directory of your game installation so you can simultaneously install multiple Modlists at once. This Modlist does not do that, instead it uses a plugin called **Root Builder**.
 
-Now that you've performed a clean install for Fallout 4 and generated all of the necessary files, it's time to install the modlist itself.
+What **Root Builder** is, is it's a plugin that allows root directed files such as F4SE, ENBSeries, etc. to be directly or virtually implemented into the game folder without actually having to install it directly.
 
-To begin, go to the a new drive location (Same location to where Fallout 4 is installed), I.E. the base directory for a drive, create a new folder and call it whatever you please, Wabbajack ideally. Inside of that folder, download the Wabbajack tool itself and run it inside of that folder. Create a new folder inside of the Wabbajack directory and call it Modlists.
+The benefits of this are as follows:
 
-The folder structure should look as follows:
+- Seamlessly integrate root files, such as F4SE, ENBseries and Presets directly into the game directory
+- Installation of root mods like any other normal mod installation through Mod Organizer
+- Simple enabling/disabling of root mods for further compatibility amongst other Modlists
 
-```BLANK
+The only downside to this is that you will have to Clear each Root Builder build every time you wish to switch to another Modlist. However if you're jumping Modlist to Modlist every day, you may as well settle down and build your own.
+
+***If*** you would like to prevent this and go another step up, you can change the way Root Builder actually handles these files so you do not have to do this every time. This is not recommended, but will suffice if you wish to do so.
+
+<details>
+  <summary>Changing Root Builder Mode</summary>
+
+To simply make this change, go to the Root Builder plugin at the top of your Mod Organizer. Click **Root Builder > Root Builder**, then under **Mode** choose the USVFS + Links mode.
+
+![Root Builder Mode](https://cdn.discordapp.com/attachments/1006009070953713755/1012332780107087963/unknown.png)
+
+</details>
+
+## Wabbajack Installation
+
+Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54871?tab=files) main file through the Wabbajack installer program.
+
+I recommend using a folder structure similar to this:
+```
 Wabbajack (Make This)
 ┗ Downloads (Make This)
 ┗ Modlists (Make This)
@@ -31,7 +51,11 @@ Wabbajack (Make This)
     ┗ (Wabbajack Files Will Download Here)
 ```
 
-Now, launch Wabbajack and download the Wabbajack file from the Files tab on Nexus and click the Install From Drive button in Wabbajack. Locate the Wabbajack file and click open. Choose the install location inside of the Modlists folder you created above earlier. You can specify the download location for the wabbajack mods to install to another location if you choose. Once finished, hit the button to the right and it will begin downloading everything needed.
+Note that the installation of the Wabbajack Modlist ***REQUIRES*** to be installed on the same drive as your Fallout 4 installation, otherwise things will fail.
+
+It is also highly recommended to ensure that your Fallout 4 installation is outside of any Windows Protected folders, I.E. **Program Files (x86)** and **Program Files**. Ideally, just simply install your games outside of your Windows installation drive.
+
+Optionally, once you've got the Modlist installed, you can add a shortcut to the executable file inside of the Mod Organizer installation to directly launch the Modlist every time.
 
 ### Building Root Files
 
@@ -45,6 +69,7 @@ It is ***REQUIRED*** that you build these root files before proceeding, otherwis
   ![Root Builder](https://cdn.discordapp.com/attachments/1006009070953713755/1011807258704879726/unknown.png)
 
 Any time you are finished running this Modlist and wish to switch to another one of the same game type, simply come back to this menu and click Clear.
+
 
 ## Changing INI Core Count Variable
 
@@ -92,7 +117,6 @@ Some mods within this modlist aren't entirely required, but recommended to fit w
 
 Find below the list of optional mods you can disable below:
 
-- Fallout 4 HD Overhaul (Installation instructions found below, for adding to the modlist separately)
 - FallUI Collection (If you disable the Item Sorter mod, disable the Inventory one as well)
 - LC and CC Texture Mods (No need to rebuild LODs or anything, just disable them)
 - LevelUpMenuEx
@@ -116,12 +140,3 @@ After you've succesfully downloaded and installed the Modlist, install any of th
 4. In Luxor's LOD Generation Guide, thank you Luxor, match your LOD Generation settings to the ones provided on the [Nexus Page](https://www.nexusmods.com/fallout4/mods/49362)
 5. Once everything's ready to go, hit Generate. Give or take about 30 minutes to complete the generation.
 6. Now close the program, and in your Overwrite folder, drag and drop the Textures and Meshes folder into the LODGeneration mod folder.
-
-### Installing ShadowBoost [Optional, But Recommended]
-
-ShadowBoost is a method of maintaining decent quality shadows with dynamic rendered distances to preserve framerate at a specified target. For this reason, we will be using it in our modlist. In the Modlist, I provide an already created ASI file for the Modlist so you don't have to, all you have to do is install the mod.
-
-1. Visit the [ShadowBoost website](http://www.dev-c.com/fallout4/shadowboost/), and in the box at the bottom, click the Download button.
-2. In your Mod Organizer, drag and drop the archive into the Downloads tab.
-3. Install the mod, and at the popup for the incorrect Data folder structure screen, right-click on the `<data directory>` and click **Create new directory**. Name it Root
-4. Drag and drop the files bin folder into the Root folder. Click okay and agree on the next screen.

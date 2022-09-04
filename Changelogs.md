@@ -1,8 +1,6 @@
-# Atomic Warfare Update Changelogs
-
 Here is the full comprehensive list of every change in Atomic Warfare, allowing you to view what exactly has changed. The list goes from Newest Update to Oldest Update.
 
-## Changelogs
+---
 
 ### Version 1.5.0
 

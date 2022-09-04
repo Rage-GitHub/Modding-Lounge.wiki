@@ -1,5 +1,3 @@
-# Important Notes After Installation
-
 Below is a defined list of notes and information you need to know once you've successfully installed and launched the Modlist. The modlist is a huge one at that, and has a lot of settings to make changes to the game in aa specific way. Thanks to MCM Settings Manager by m8r98a4f2, Modlists can now ship their predefined settings for various mods in the MCM by the click of a button.
 
 ## Mod Organizer Executables
@@ -13,8 +11,6 @@ Do not use the other executables, unless you plan on changing the paths to the a
 If and when an update is released for the Modlist, you can simply overwrite the same directory to where you first installed the Modlist. Simply download the latest version, install through Wabbajack and set the installation location to the current directory for the Modlist.
 
 Note that doing this will overwrite any changes you have made to mods, any additional mods you've added, and any files generally made by you. If you would like to save these files, simply create a folder elsewhere and save all of the mods, configs, and files you wish to keep in that folder and re-add them every time.
-
-Unfortunately
 
 ## In-Game Settings
 

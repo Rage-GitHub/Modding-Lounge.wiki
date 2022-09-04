@@ -1,6 +1,6 @@
 Installation for the Wabbajack Modlist is pretty straightforward and simple, as most of the necessary mods and files are included within the installation process of the Modlist.
 
-# Preparing Game Installation
+## Preparing Game Installation
 
 Thanks to the method that is used within this Modlist, there's not much you need to do to prepare your game other than having a clean game installation.
 

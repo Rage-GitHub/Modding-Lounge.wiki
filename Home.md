@@ -14,7 +14,7 @@ For known issues and progress, visit the GitHub [Known Issues.md](https://github
 
 ## Main Takeaways
 
-Atomic Warfare provides an overall balanced and fair content to performance ratio, allowing for a wide variety of visuals to appear while also not sacrificing your FPS to the FPS Gods. With this, a lot of really great and popular Quest mods, such Fourville, Old Time Religion, Point Lookout and more have been featured within this Collection.
+Atomic Warfare is an overhaul immersive, hardcore Tarkov/S.T.A.L.K.E.R.-like experience with amazing combat and new gameplay mechanics. With hundreds of hours of new Quests and New Lands to explore, you're surely to be bound to playing with endless entertainment.
 
 ### Quests and Adventures
 

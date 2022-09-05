@@ -2,7 +2,29 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 1.5.0
+### Version 1.5.1
+
+#### Release Date
+
+> 9/4/2022
+
+#### Notes
+
+> No new save is required for this update.
+
+#### Gameplay Changes & Tweaks
+
+- DISABLED Damn Apocalypse Uninstall plugin
+
+#### DEF_UI & HUD Mods
+
+- REMOVED HUDCaps
+  - This mod is reportedly known for breaking the saving of games and can become seriously corrupt.
+
+---
+
+<details>
+<summary>Version 1.5.0</summary>
 
 #### Release Date
 
@@ -40,8 +62,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 #### HUD & DEF_UI Mods
 
 - ADDED HUDCaps
-
----
+</details>
 
 <details>
 <summary>Version 1.4.1</summary>

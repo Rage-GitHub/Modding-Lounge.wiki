@@ -2,7 +2,39 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 1.5.1
+### Version 1.6.0
+
+#### Release Date
+
+> 9/8/2022
+
+#### Notes
+
+> A new save is required for this update.
+
+#### Fast Starts & Frameworks
+
+- UPDATED Baka Framework
+
+#### Gameplay Changes & Tweaks
+
+- ADDED Levelled List Framework
+- ADDED Everyone's Best Friend
+- ADDED Immersive Dogmeat
+
+#### New Weapons, Armor, Clothing
+
+- UPDATED 12.7mm SMG
+
+#### Quest & Exterior World Edits
+
+- ADDED South of the Sea - Atoms Storm
+- ADDED Ryn's Fallout 4
+
+---
+
+<details>
+<summary>Version 1.5.1</summary>
 
 #### Release Date
 
@@ -20,8 +52,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 - REMOVED HUDCaps
   - This mod is reportedly known for breaking the saving of games and can become seriously corrupt.
-
----
+</details>
 
 <details>
 <summary>Version 1.5.0</summary>

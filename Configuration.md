@@ -12,6 +12,8 @@ If and when an update is released for the Modlist, you can simply overwrite the 
 
 Note that doing this will overwrite any changes you have made to mods, any additional mods you've added, and any files generally made by you. If you would like to save these files, simply create a folder elsewhere and save all of the mods, configs, and files you wish to keep in that folder and re-add them every time.
 
+If you wish to prevent this, simply add `[NoDelete]` to the beginning of any mod you personally installed into Mod Organizer and Wabbajack will know to avoid removing this. Courtesy of Screaming Lake for this
+
 ## In-Game Settings
 
 ### MCM Settings

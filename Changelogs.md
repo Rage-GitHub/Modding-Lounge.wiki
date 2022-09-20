@@ -2,7 +2,51 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 1.6.0
+### Version 1.7.0
+
+#### Release Date
+
+> 
+
+#### Notes
+
+> No new save game is required for this update.
+>
+> Keep note that some changes may not take effect.
+
+#### Source Engine
+
+- ADDED NVIDIA Reflex Support
+  - If you're not a NVIDIA GPU user, disable this. This is included by default, assuming most users are NVIDIA users. This is occasionally useful for users with a GPU of GTX 900 and above.
+- CHANGED High FPS Physics Fix VSync to disabled instead of enabled
+
+#### Settlement Mods
+
+- ADDED Place Everywhere
+- ADDED HR's In-Game Collectible Maps and Display
+- ADDED Working Aquariums
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED Nina's Proper Pipe Guns Replacer
+
+#### New Weapons, Armor, Clothing
+
+- ADDED Mercenary Outfit Pack
+
+#### Patches
+
+- ADDED Everyone's Best Friend - UFO4P Patch
+
+#### Modlist Changes
+
+- ADDED Downloadable files of the LODGeneration and MCM Settings on Nexus to allow the Wabbajack file to be significantly smaller, as well as providing dynamic updates to those files so you no longer have to download the same files every update.
+  - This provides the ability for me to push out hotfixes for these files without having to recompile the modlist, as well as allowing current users of the modlist a faster solution to updating the modlist.
+
+---
+
+<details>
+<summary>Version 1.6.0</summary>
 
 #### Release Date
 
@@ -30,8 +74,8 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 - ADDED South of the Sea - Atoms Storm
 - ADDED Ryn's Fallout 4
-
 ---
+</details>
 
 <details>
 <summary>Version 1.5.1</summary>
@@ -52,6 +96,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 - REMOVED HUDCaps
   - This mod is reportedly known for breaking the saving of games and can become seriously corrupt.
+---
 </details>
 
 <details>
@@ -93,6 +138,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 #### HUD & DEF_UI Mods
 
 - ADDED HUDCaps
+---
 </details>
 
 <details>
@@ -120,7 +166,7 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 
 - ADDED Latest changes of Artifice Crafting
 - FIXED Some Modlist patch changes to better fit the Modlist
-
+---
 </details>
 
 <details>
@@ -163,7 +209,7 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
   - Crashing after exiting Character Creation menu (Not the white flashbang after exiting, still looking into that)
 - CHANGED MCM Settings to include a non-editable preset, meaning you can not accidentally apply changes you've made over it.
 - CHANGED Various MCM Settings to better fit the Modlist in an ideal way that's not too unbearable.
-
+---
 </details>
 
 <details>
@@ -180,7 +226,7 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - ADDED Hunter of the Commonwealth in replacement of Mutant Menagerie for a more simplified hunting experience
 - ADDED Better Power Armor - Redux to make PA more tankier and worth the risk of acquiring
 - FIXED Various issues throughout modlist, and implemented some patching in the modlist patch
-
+---
 </details>
 
 <details>
@@ -204,7 +250,7 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - FIXED Pineneedle Rest overwriting Start Me Up Nuka World Patch
 - FIXED UFO4P changes not being carried over for AO_Companion_Bar quest
 - REMOVED Executables from Mod Organizer executable list to prevent users from launching broken executables
-
+---
 </details>
 
 <details>
@@ -225,5 +271,4 @@ No new save game is necessary upon updating the Modlist. Only change the MCM set
 - FIXED Missing textures in Concord Museum
 - FIXED Potentially removed stuttering and FPS spikes
 - FIXED Inability to launch Fallout 4 Script Extender
-
 </details>

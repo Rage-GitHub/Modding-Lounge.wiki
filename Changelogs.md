@@ -2,11 +2,73 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 1.7.0
+### Version 1.8.0
 
 #### Release Date
 
-> 
+> 9/24/2022, 6:42AM EST
+
+#### Notes
+
+> No new save game is required for this update.
+>
+> Keep note that some changes may not take effect.
+
+#### Source Engine
+
+- UPDATED Shadow Boost
+
+#### Gameplay Changes & Tweaks
+
+- ADDED Be A Vendor
+- UPDATED Leveled Item Framewrok
+
+#### Radio and Audio Mods
+
+- ADDED JSRS Movement Sounds
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED FlaconOil's Complete Retexture Project
+  - Added 2K Variants, this mod is not required but is highly recommended.
+- ADDED Retextured Water
+- ADDED Retextured Chems v.1
+- ADDED Retextured Chems v.2
+
+#### New Weapons, Armor, Clothing
+
+- ADDED Volkssturmgewehr
+- ADDED Service Rifle
+
+#### Quest & Exterior World Edits
+
+- ADDED People Live In - Unmarked Raider Camps Pack 1
+
+#### Weapon and Armor Modifications
+
+- ADDED West-Tek Optics Pack
+- UPDATED See Through Scopes
+  - This is to include the Service Rifle mod support for STS.
+
+#### Patches and Overrides
+
+- ADDED Volkssturmgewehr - See Through Scopes Patch
+- ADDED Volkssturmgewehr - Leveled List Patch
+- ADDED Crafting Patch - Start Me Up Patch
+- REVISED Modlist Patch
+  - Forwarded Be Exceptional changes conflicting with MAIM/MAIM Lite to correct skills and perks being enabled and/or effects changed.
+  - Tweaked Jet chem constructible component requirements to use Damn Apocalypse's components and added Be Exceptional's perk requirement
+  - Reduced the American 180 ammo spawns on enemies to a reasonable amount similar to Damn Apocalypse's fashion.
+- REVISED Artifice Crafting - MAIM/MAIM Lite Patches
+  - Changed perk requirements to inherit Be Exceptional perk requirements
+---
+
+<details>
+<summary>Version 1.7.0</summary>
+
+#### Release Date
+
+> 9/21/2022, 1:44AM EST
 
 #### Notes
 
@@ -42,8 +104,8 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 - ADDED Downloadable files of the LODGeneration and MCM Settings on Nexus to allow the Wabbajack file to be significantly smaller, as well as providing dynamic updates to those files so you no longer have to download the same files every update.
   - This provides the ability for me to push out hotfixes for these files without having to recompile the modlist, as well as allowing current users of the modlist a faster solution to updating the modlist.
-
 ---
+</details>
 
 <details>
 <summary>Version 1.6.0</summary>

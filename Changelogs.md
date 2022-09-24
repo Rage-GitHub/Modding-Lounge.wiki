@@ -21,7 +21,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 #### Gameplay Changes & Tweaks
 
 - ADDED Be A Vendor
-- UPDATED Leveled Item Framewrok
+- UPDATED Leveled Item Framework
 
 #### Radio and Audio Mods
 

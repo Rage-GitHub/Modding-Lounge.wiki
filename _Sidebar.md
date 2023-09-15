@@ -2,7 +2,7 @@
 
 Find all of the information regarding the Modlist below.
 
-### [Introductory](https://github.com/Rage-GitHub/Atomic-Warfare/wiki)
+### [Modlists](https://github.com/Rage-GitHub/Atomic-Warfare/wiki)
 
 - [Main Takeaways](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#main-takeaways)
   - [Quests and Adventures](https://github.com/Rage-GitHub/Atomic-Warfare/wiki#quests-and-adventures)

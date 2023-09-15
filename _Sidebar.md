@@ -14,3 +14,8 @@ Find all of the information regarding the Modlist below.
   - [Installation](https://github.com/Rage-GitHub/Modding-Lounge/wiki/WP-Installation)
   - [Configuration](https://github.com/Rage-GitHub/Modding-Lounge/wiki/WP-Configuration)
   - [Changelogs](https://github.com/Rage-GitHub/Modding-Lounge/wiki/WP-Changelogs)
+- [Fable Lore](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Main-Page)
+  - [Requirements](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Requirements)
+  - [Installation](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Installation)
+  - [Configuration](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Configuration)
+  - [Changelogs](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Changelogs)

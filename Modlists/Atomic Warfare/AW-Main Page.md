@@ -28,5 +28,3 @@ Atomic Warfare is an overhaul immersive, hardcore Tarkov/S.T.A.L.K.E.R.-like exp
 - Specifically chosen game tweaks to provide the best and most optimized experience for Fallout 4 there is, with hundreds of mods running simultaneously.
 
 I've been tweaking and making necessary changes to optimize Fallout 4 to the best of it's capability, while retaining fidelity to offer the best visual to performance ratio. An example of Downtown Boston, near Goodneighbor, which is usually the most taxing location can be seen in the media.
-
-For the full list of mods and files included within the Modlist, visit the [Wabbajack Archive List](https://www.wabbajack.org/search/AtomicWarfare/Atomic_Warfare) page.

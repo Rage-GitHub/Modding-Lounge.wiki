@@ -27,7 +27,7 @@ Find each Modlist below for the corresponding game that you wish to view, as wel
 
 ### Skyrim Anniversary Edition
 
-- [Fable Lore]()
+- [Fable Lore](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Main-Page)
   - An Anniversary Edition based Modlist, with modernizing combat, a survival focus, lore and content expansion, and more than 4 new major DLC-mods to explore. Maintained to be lightweight, small and non-ENB, this list is perfect for any user looking for an expanded version of Skyrim.
 
 ### S.T.A.L.K.E.R Anomaly

@@ -61,82 +61,10 @@ Optionally, once you've got the Modlist installed, you can add a shortcut to the
 
 The Modlist contains all of the necessary files for Fallout 4 to function with root files, such as F4SE, ENBSeries, etc.
 
-It is ***REQUIRED*** that you build these root files before proceeding, otherwise issues may arise once you start to try and play.
-
-1. Inside of the Modlist Mod Organizer installation, click the Puzzle Piece dropdown and click Root Builder.
-2. In the list for Root Builder, click the Build button.
-
-  ![Root Builder](https://cdn.discordapp.com/attachments/1006009070953713755/1011807258704879726/unknown.png)
-
-Any time you are finished running this Modlist and wish to switch to another one of the same game type, simply come back to this menu and click Clear.
-
+While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
 
 ## Changing INI Core Count Variable
 
 There is a core count variable called `iNumHWThreads=6` set within the **Fallout4Custom.ini** file under the `[General]` section. Change this value to the amount of PHYSICAL cores your have, I.E. if it's a 6 Core 12 Thread CPU, you set the value to 6 and not 12. 
 
 This can help accelerate script loading as well as rendering assets needed rendered from the GPU, allowing for more optimal performance.
-
-## Optimizing INIs to Your Hardware
-
-Generally, INIs are shipped with predefined variables. For this case, the modlist is shipped with the High preset defined by BethINI. This can be changed if you can not run the BethINI High preset. 
-
-With Mod Organizer closed, launch open BethINI (This guide assumes you have preemptively installed BethINI as per the requirements) In the setup tab, make sure all of the locations are pointed to the correct directory, I.E. the INI path to your **Documents > MyGames > Fallout4** folder. 
-
-In BethINI, set the resolution to your current display's resolution, choose the Preset given by default when you launch the Fallout 4 Launcher, and hit Recommended Tweaks. Ensure that **Load Loose Files** and **Enable File Selection** are ticked on. Save and Exit.
-
-Make sure that in the Fallout4Custom.ini, which can be edited from Mod Organizer using the INI Editor in the Puzzle Piece Dropdown, that these values match as follows:
-
-```INI
-[Decals]
-bDecals=1
-bSkinnedDecals=1
-uMaxSkinDecalPerActor=5
-uMaxSkinDecals=10
-
-[Display]
-bDynamicObjectQueryManager=1 
-bMultiThreadedRendering=1 
-bMultiThreadedAccumulation=1 
-bMultiThreadedRenderingUNP=1
-fSAOBias=0.6
-fSAOIntensity=7.1
-fSAORadius=108.2
-
-[General]
-iTextureDegradeDistance0=1600
-iTextureDegradeDistance1=3000
-iTextureUpgradeDistance0=1200
-iTextureUpgradeDistance1=2400
-sStartingConsoleCommand=bat godrays;bat cl
-```
-
-## Enabling/Disabling Mods
-
-Some mods within this modlist aren't entirely required, but recommended to fit with the modlist style. However, if these mods don't fit your needs or wants, you can simply disable them.
-
-Find below the list of optional mods you can disable below:
-
-- FallUI Collection (If you disable the Item Sorter mod, disable the Inventory one as well)
-- LC and CC Texture Mods (No need to rebuild LODs or anything, just disable them)
-- LevelUpMenuEx
-- PipBoyTabs
-- Thaylar's Armor and Clothing Enhanced
-- Uneducated Shooter (Disable within Mod Organizer)
-
-### Installing Fallout 4 HD Overhaul by Luxor [Optional]
-
-As many of you know, FO4HD Overhaul is an extremely large and ambitious project by Luxor providing retextures of ***EVERY*** item in the game, from caps to skyscrapers. Of course, the download size, requirements to run it, and sheer overhaul from this mod may not suit everyones wants or needs. For this reason, as of Version 1.2.0 of the modlist, I've excluded it as a separate step of installation for the Modlist.
-
-With the Modlist, comes pregenerated LOD files for the current state of the Modlist. If you plan on installing FO4HD Overhaul, you will have to, instead run and generate new LOD files for it.
-
-After you've succesfully downloaded and installed the Modlist, install any of the FO4HD Overhaul files you wish to use. This can be done easily by preemptively seting the Download location during the Wabbajack Modlist installation to a folder where the archives are already present, with meta data files, or by simply dragging and dropping those archives into the Downloads tab of Mod Organizer.
-
-#### Generating LOD Files
-
-1. Witihin the LODGeneration mod at the bottom of the list in the left pane, open the folder for that in File Explorer and delete the Textures and Meshes folders.
-2. In the executables list, select xLODGenx64 and let it start up. (This step assumes you've preemptively installed xLODGenx64 and added it as an executable)
-3. In the Worldspaces list, right-click and hit Select All
-4. In Luxor's LOD Generation Guide, thank you Luxor, match your LOD Generation settings to the ones provided on the [Nexus Page](https://www.nexusmods.com/fallout4/mods/49362)
-5. Once everything's ready to go, hit Generate. Give or take about 30 minutes to complete the generation.
-6. Now close the program, and in your Overwrite folder, drag and drop the Textures and Meshes folder into the LODGeneration mod folder.

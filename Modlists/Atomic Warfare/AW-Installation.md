@@ -29,14 +29,7 @@ The only downside to this is that you will have to Clear each Root Builder build
 
 ***If*** you would like to prevent this and go another step up, you can change the way Root Builder actually handles these files so you do not have to do this every time. This is not recommended, but will suffice if you wish to do so.
 
-<details>
-  <summary>Changing Root Builder Mode</summary>
-
 To simply make this change, go to the Root Builder plugin at the top of your Mod Organizer. Click **Root Builder > Root Builder**, then under **Mode** choose the USVFS + Links mode.
-
-![Root Builder Mode](https://cdn.discordapp.com/attachments/1006009070953713755/1012332780107087963/unknown.png)
-
-</details>
 
 ## Wabbajack Installation
 

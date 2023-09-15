@@ -1,0 +1,336 @@
+Here is the full comprehensive list of every change in Atomic Warfare, allowing you to view what exactly has changed. The list goes from Newest Update to Oldest Update.
+
+---
+
+### Version 1.8.0
+
+#### Release Date
+
+> 9/24/2022, 6:42AM EST
+
+#### Notes
+
+> No new save game is required for this update.
+>
+> Keep note that some changes may not take effect.
+
+#### Source Engine
+
+- UPDATED Shadow Boost
+
+#### Gameplay Changes & Tweaks
+
+- ADDED Be A Vendor
+- UPDATED Leveled Item Framework
+
+#### Radio and Audio Mods
+
+- ADDED JSRS Movement Sounds
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED FlaconOil's Complete Retexture Project
+  - Added 2K Variants, this mod is not required but is highly recommended.
+- ADDED Retextured Water
+- ADDED Retextured Chems v.1
+- ADDED Retextured Chems v.2
+
+#### New Weapons, Armor, Clothing
+
+- ADDED Volkssturmgewehr
+- ADDED Service Rifle
+
+#### Quest & Exterior World Edits
+
+- ADDED People Live In - Unmarked Raider Camps Pack 1
+
+#### Weapon and Armor Modifications
+
+- ADDED West-Tek Optics Pack
+- UPDATED See Through Scopes
+  - This is to include the Service Rifle mod support for STS.
+
+#### Patches and Overrides
+
+- ADDED Volkssturmgewehr - See Through Scopes Patch
+- ADDED Volkssturmgewehr - Leveled List Patch
+- ADDED Crafting Patch - Start Me Up Patch
+- REVISED Modlist Patch
+  - Forwarded Be Exceptional changes conflicting with MAIM/MAIM Lite to correct skills and perks being enabled and/or effects changed.
+  - Tweaked Jet chem constructible component requirements to use Damn Apocalypse's components and added Be Exceptional's perk requirement
+  - Reduced the American 180 ammo spawns on enemies to a reasonable amount similar to Damn Apocalypse's fashion.
+- REVISED Artifice Crafting - MAIM/MAIM Lite Patches
+  - Changed perk requirements to inherit Be Exceptional perk requirements
+---
+
+<details>
+<summary>Version 1.7.0</summary>
+
+#### Release Date
+
+> 9/21/2022, 1:44AM EST
+
+#### Notes
+
+> No new save game is required for this update.
+>
+> Keep note that some changes may not take effect.
+
+#### Source Engine
+
+- ADDED NVIDIA Reflex Support
+  - If you're not a NVIDIA GPU user, disable this. This is included by default, assuming most users are NVIDIA users. This is occasionally useful for users with a GPU of GTX 900 and above.
+- CHANGED High FPS Physics Fix VSync to disabled instead of enabled
+
+#### Settlement Mods
+
+- ADDED Place Everywhere
+- ADDED HR's In-Game Collectible Maps and Display
+- ADDED Working Aquariums
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED Nina's Proper Pipe Guns Replacer
+
+#### New Weapons, Armor, Clothing
+
+- ADDED Mercenary Outfit Pack
+
+#### Patches
+
+- ADDED Everyone's Best Friend - UFO4P Patch
+
+#### Modlist Changes
+
+- ADDED Downloadable files of the LODGeneration and MCM Settings on Nexus to allow the Wabbajack file to be significantly smaller, as well as providing dynamic updates to those files so you no longer have to download the same files every update.
+  - This provides the ability for me to push out hotfixes for these files without having to recompile the modlist, as well as allowing current users of the modlist a faster solution to updating the modlist.
+---
+</details>
+
+<details>
+<summary>Version 1.6.0</summary>
+
+#### Release Date
+
+> 9/8/2022
+
+#### Notes
+
+> A new save is required for this update.
+
+#### Fast Starts & Frameworks
+
+- UPDATED Baka Framework
+
+#### Gameplay Changes & Tweaks
+
+- ADDED Levelled List Framework
+- ADDED Everyone's Best Friend
+- ADDED Immersive Dogmeat
+
+#### New Weapons, Armor, Clothing
+
+- UPDATED 12.7mm SMG
+
+#### Quest & Exterior World Edits
+
+- ADDED South of the Sea - Atoms Storm
+- ADDED Ryn's Fallout 4
+---
+</details>
+
+<details>
+<summary>Version 1.5.1</summary>
+
+#### Release Date
+
+> 9/4/2022
+
+#### Notes
+
+> No new save is required for this update.
+
+#### Gameplay Changes & Tweaks
+
+- DISABLED Damn Apocalypse Uninstall plugin
+
+#### DEF_UI & HUD Mods
+
+- REMOVED HUDCaps
+  - This mod is reportedly known for breaking the saving of games and can become seriously corrupt.
+---
+</details>
+
+<details>
+<summary>Version 1.5.0</summary>
+
+#### Release Date
+
+> 9/2/2022
+
+#### Notes
+
+> No new save is required for this update.
+
+#### Source Engine
+
+- ADDED Shadow Boost
+
+#### Fast Starts & Frameworks
+
+- UPDATED Start Me Up Redux
+- UPDATED Baka Framework
+
+#### New Weapons, Armor, Clothing
+
+- ADDED NZ-41
+- ADDED 12.7mm SMG
+- ADDED Recharger Gun
+- UPDATED Lore Friendly 5.56 Collection
+- REMOVED Stealth Pack
+
+#### Quest & Exterior World Edits
+
+- ADDED Roadside Pines Motel
+
+#### Visual, Texture, Atmospheric Improvements
+
+- ADDED Cinematic Lensflares
+
+#### HUD & DEF_UI Mods
+
+- ADDED HUDCaps
+---
+</details>
+
+<details>
+<summary>Version 1.4.1</summary>
+
+#### Notes
+
+No new save game is necessary upon updating the Modlist. Only change the MCM settings and add the additional mods.
+
+#### Gameplay
+
+- ADDED Gas Masks of the Wasteland
+- ADDED Be Exceptional
+
+#### Animations
+
+- CHANGED asXas Right-handed hunting rifle with Wardaddy's Right-handed hunting rifle
+
+#### Patches
+
+- ADDED Point Lookout patch for Damn Apocalypse
+- ADDED Miami Misadventures patch for Damn Apocalypse
+
+#### Modlist Changes
+
+- ADDED Latest changes of Artifice Crafting
+- FIXED Some Modlist patch changes to better fit the Modlist
+---
+</details>
+
+<details>
+<summary>Version 1.4.0</summary>
+
+#### Gameplay
+
+- ADDED Diacute's Backpack Rebalances
+
+#### Animations
+
+- ADDED Right-Handed Lever Action Replacer
+- ADDED Nuka World AK Replacer
+- ADDED Double Barrel Shotgun Reload
+- ADDED Thompson SMG Replacer
+- ADDED 10mm Animations
+- ADDED Combat Rifle/Shotgun Replacer
+
+#### Weapons/Armor
+
+- ADDED A Bundle of Tape
+- ADDED American 180
+- ADDED Makeshift Shotgun
+- REMOVED All A Unique Weapons Concept mods by Pigness
+
+#### Textures/Meshes
+
+- ADDED HD LOD Textures (Alternative to FO4HD Overhaul LOD Textures)
+- ADDED Weston Water LOD
+
+#### Patches
+
+- ADDED Damn Apocalypse Patches for various mods
+
+#### Modlist Changes
+
+- FIXED Various issues in Modlist
+  - Item Sorter Patch not being included in correctly
+  - Executables and directories not available
+  - Crashing after exiting Character Creation menu (Not the white flashbang after exiting, still looking into that)
+- CHANGED MCM Settings to include a non-editable preset, meaning you can not accidentally apply changes you've made over it.
+- CHANGED Various MCM Settings to better fit the Modlist in an ideal way that's not too unbearable.
+---
+</details>
+
+<details>
+<summary>Version 1.3.0</summary>
+
+- ADDED MAIM in replacement to Wasteland Ballistics, An76 and other combat mods
+- ADDED Custom Mod/Addon called Artifice Crafting, a new method to crafting items such as weapons and armor
+- ADDED Condition Boy to work in conjunction with MAIM
+- ADDED SCOURGE and it's patches for a more balanced and fair NPC skill distribution system
+- ADDED FO4 Hotkeys and MCM Hotkeys to assign custom hotkey actions such as lowering a weapon
+- ADDED Damn Apocalypse and it's modules, except combat for a more harsher and challenging survival experience
+- ADDED Campsite for an alternative to camping from An76
+- ADDED Survival Configuration Menu to fine tune the survival mode aspects
+- ADDED Hunter of the Commonwealth in replacement of Mutant Menagerie for a more simplified hunting experience
+- ADDED Better Power Armor - Redux to make PA more tankier and worth the risk of acquiring
+- FIXED Various issues throughout modlist, and implemented some patching in the modlist patch
+---
+</details>
+
+<details>
+<summary>Version 1.2.1</summary>
+
+- ADDED Dual .44 Magnums by neeher
+- ADDED Juger Pistols by neeher
+- ADDED Spiffy's Workshop Textures by spiffyskytrooper
+- ADDED Compatibility for An76 to utilize Wasteland Medic items
+- ADDED Compatibility between Looted World and Wasteland Medic overriding Leveled Items
+- ADDED Compatibility between mods for the PowerArmor Race
+- ADDED Combined compatibility for WorkshopAttackNode quest
+- ADDED Compatibility for Random Encounter Framework between conflicting mods
+- CHANGED LC's Commemorative Mural to 8K Version
+- CHANGED LC's Deathclaw Eggs to 2K Version
+- CHANGED Wiki to include important notes on Root Builder
+- FIXED Conflicts within FO4Edit to resolve some issues
+- FIXED Sound issue with Sound Zero and Unofficial Falout 4 Patch
+- FIXED Conflicts between RAW INPUT overwriting MAIM Speed movement data values
+- FIXED Classic Ghoul Race not carrying over UFO4P changes
+- FIXED Pineneedle Rest overwriting Start Me Up Nuka World Patch
+- FIXED UFO4P changes not being carried over for AO_Companion_Bar quest
+- REMOVED Executables from Mod Organizer executable list to prevent users from launching broken executables
+---
+</details>
+
+<details>
+<summary>Version 1.2.0</summary>
+
+- ADDED ShadowBoost
+- ADDED Jamaica Plain Pathfinding Fix
+- ADDED You and What Army
+- ADDED People Live In mods
+- ADDED Junkier Junk
+- ADDED BakaFramework
+- ADDED Random Encounter Framework
+- ADDED Fallout76 Loading Styles
+- ADDED Crafting Hightlight Fix
+- ADDED Console Commands Extender
+- REMOVED FO4HDOverhaul from main installation
+- REPLACED Previs Repair Pack with BostonFPS and BostonFPS PRP Edition
+- FIXED Missing textures in Concord Museum
+- FIXED Potentially removed stuttering and FPS spikes
+- FIXED Inability to launch Fallout 4 Script Extender
+</details>

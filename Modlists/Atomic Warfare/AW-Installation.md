@@ -56,8 +56,16 @@ The Modlist contains all of the necessary files for Fallout 4 to function with r
 
 While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
 
-## Changing INI Core Count Variable
+### Changing INI Core Count Variable
 
 There is a core count variable called `iNumHWThreads=6` set within the **Fallout4Custom.ini** file under the `[General]` section. Change this value to the amount of PHYSICAL cores your have, I.E. if it's a 6 Core 12 Thread CPU, you set the value to 6 and not 12. 
 
 This can help accelerate script loading as well as rendering assets needed rendered from the GPU, allowing for more optimal performance.
+
+## Updating The Modlist
+
+If and when an update is released for the Modlist, you can simply overwrite the same directory to where you first installed the Modlist. Simply download the latest version, install through Wabbajack and set the installation location to the current directory for the Modlist.
+
+Note that doing this will overwrite any changes you have made to mods, any additional mods you've added, and any files generally made by you. If you would like to save these files, simply create a folder elsewhere and save all of the mods, configs, and files you wish to keep in that folder and re-add them every time.
+
+If you wish to prevent this, simply add `[NoDelete]` to the beginning of any mod you personally installed into Mod Organizer and Wabbajack will know to avoid removing this. Courtesy of Screaming Lake for this

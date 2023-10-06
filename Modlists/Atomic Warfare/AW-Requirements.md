@@ -6,10 +6,6 @@ This Modlist is built upon a specific set of requirements needed for the best ex
 
 - Clean Fallout 4 Install
 - All Fallout 4 DLC
-- [FO4Edit](https://www.nexusmods.com/fallout4/mods/2737/?tab=files)
-- [FO4LODGen](https://mega.nz/file/RdwTQZjA#ux183NHWKCbje7cXrn2XV9EgPhPScXdAox9WYJ3vkUk)
-- [FO4LODGen Resources](https://mega.nz/file/BZhlVCAJ#s-GqqbnJlZDvCLPiRw1Wm1EWGqMQCuh4CR8Zzn8POM4)
-- [BethINI](https://www.nexusmods.com/fallout4/mods/67?tab=files)
 
 ## Hardware Requirements
 

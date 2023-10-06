@@ -2,7 +2,25 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 1.8.0
+### Version 3.0.0
+
+#### Release Date
+
+> 9/24/2022, 6:42AM EST
+
+#### Notes
+
+> A new save is required.
+>
+> This is a complete rebuild of the list.
+
+### ADDED
+#### Test
+- Mod
+
+---
+<details>
+<summary>Version 1.8.0</summary>
 
 #### Release Date
 
@@ -62,7 +80,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - REVISED Artifice Crafting - MAIM/MAIM Lite Patches
   - Changed perk requirements to inherit Be Exceptional perk requirements
 ---
-
+</details>
 <details>
 <summary>Version 1.7.0</summary>
 

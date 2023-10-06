@@ -4,7 +4,7 @@ Atomic Warfare is a comprehensive modlist that focuses on improving over the Van
 
 For support and live chat, visit my [personal Discord](http://discord.gg/fEBJYFnKsp). You can also find me actively messaging and maintaining more information there about the modlist and other mods I have available. Ensure you select the Atomic Warfare role as well, so you can gain access into the channels provided.
 
-For known issues and progress, visit the GitHub [Known Issues.md](https://github.com/Rage-GitHub/Atomic-Warfare/blob/main/known_issues.md) file. Report any issues via the [GitHub page](https://github.com/Rage-GitHub/Atomic-Warfare/issues) using the **Bug Report** template provided.
+For known issues and progress, visit the [Discord server](http://discord.gg/fEBJYFnKsp) and view the `#issue-tracker` channel. Report any issues via the [Discord server](http://discord.gg/fEBJYFnKsp) in the `#bug-reports` channel.
 
 ## Main Takeaways
 
@@ -12,12 +12,8 @@ Atomic Warfare is an overhaul immersive, hardcore Tarkov/S.T.A.L.K.E.R.-like exp
 
 ### Quests and Adventures
 
-- Fourville
-- Fallout 4: Point Lookout
 - Miami Misadventures: Episode 1
-- Nuka World Plus
 - Old Time Religion
-- Tales from the Commonwealth (And it's Addons)
 
 ### Noticeable Features
 

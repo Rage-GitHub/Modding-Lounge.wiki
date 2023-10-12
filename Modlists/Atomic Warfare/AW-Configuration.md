@@ -23,3 +23,22 @@ Everything else within MCM can be configured as you please, but do note that if 
 With the modlist, comes provided my own custom made preset for FallUI HUD. It is, in my opinion, the best HUD preset there is that doesn't intrude too much on the necessary information and mechanics of the interface while providing an entirely new look.
 
 There are two options for this HUD, a Hardcore mode, which removes things like reticles, enemy dots on the compass, ammo counter, etc. and then there is the default one which is everything but stylized how I designed the HUD to look.
+
+## Custom Hotkeys
+
+The modlist comes shipped with native hotkeys enabled for Fallout 4 to provide completely custom functions and keybinds. The few hotkeys already provided are:
+
+- ALT-MouseWheelDown
+    - Decrease walking/running speed
+- ALT-MouseWheelUp 
+    - Increase walking/running speed
+- C
+    - Lower or raise weapon
+- F1
+    - Opens photo mode
+- F3
+    - Shows sleep/wait menu without a need for a chair or bed
+- G
+    - Throws grenade immediately, w/out holding melee button down
+
+It is recommended to bind the vanilla default keys to something else if they conflict with these keybinds.

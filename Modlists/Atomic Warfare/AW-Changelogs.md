@@ -15,8 +15,13 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 > This is a complete rebuild of the list.
 
 ### ADDED
-#### Test
-- Mod
+- Complete rebuild of the list
+  - This update is a complete rebuild since I deleted the original modlist files, and that I also wanted to start fresh. This is ***NOT*** save safe with previous builds of the modlist so don't even think about it.
+- Winterized optional mode for the list
+  - This optional profile offers a separate mode from the main part of the modlist that gives a rich snowy, winterized experience where temperature and weather really make a difference
+  - It can be enabled safely from the **Profile selection** dropdown, but do note that saves between these two profiles are not compatibile
+    - Do not try to play with a save on another profile, as you will not get any support. The profiles are set as profile-specific saves so they won't merge together between profiles for this reason
+
 
 ---
 <details>

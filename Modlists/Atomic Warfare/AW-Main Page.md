@@ -12,15 +12,19 @@ Atomic Warfare is an overhaul immersive, hardcore Tarkov/S.T.A.L.K.E.R.-like exp
 
 ### Quests and Adventures
 
+- South of the Sea - Atom's Storm
 - Miami Misadventures: Episode 1
 - Old Time Religion
+- Simple Bounties
+- The Big Hunt Series
 
 ### Noticeable Features
 
-- Vastly improved gunplay, allowing diverse ways to take out your enemy such as new leaning mechanics, real bullet projectiles, cleaner, more realistic headsets and overall a harsher way to survive.
-- Survival needs without the need of the Survival gamemode and it's restrictions, allowing you to truly control how you want your survival playthrough to be.
-- Lots of amazing Capital Wasteland and New Vegas content, offering a lore-friendly(ish) way of introducing content from the two other amazing wasteland adventures
+- Vastly improved gunplay, allowing diverse ways to take out your enemy, real bullet projectiles, cleaner, more realistic headsets and overall a harsher way to survive.
+- More brutal survival aspects, providing an overall immersive and challenging experience to surviving in the post-appcalyptic wasteland.
 - Luscious and overhauled visuals for the maximum fidelity without compromise to give you the freedom of exploring the game like it was vanilla without the loss of vanilla.
+- Vastly improved landscaping and locations, featuring Project Apocalyptic Commonwealth as the main source along with totally overhauled forest and vegitation to bring Boston's beautiful landscape to the picture.
 - Specifically chosen game tweaks to provide the best and most optimized experience for Fallout 4 there is, with hundreds of mods running simultaneously.
-
-I've been tweaking and making necessary changes to optimize Fallout 4 to the best of it's capability, while retaining fidelity to offer the best visual to performance ratio. An example of Downtown Boston, near Goodneighbor, which is usually the most taxing location can be seen in the media.
+- Hand-crafted game edits, completely custom precombines and patches specifically curated for the modlist to offer a unique touch to Fallout 4 modding.
+- A completely separate and optional experience shipped with the modlist, offering a winterized version of a post-apocalytpic Commonwealth, with temperature management and insulation, harsher enemies and crunchy show.
+- And so much more, waiting for you to explore!

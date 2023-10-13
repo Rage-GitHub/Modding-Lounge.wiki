@@ -6,7 +6,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 #### Release Date
 
-> 10/12/2022, 3:44AM EST
+> 10/13/2022, 7:00PM EST
 
 #### Notes
 

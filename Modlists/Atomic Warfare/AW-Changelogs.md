@@ -2,7 +2,40 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 3.0.0
+### Version 3.0.1
+
+#### Release Date
+
+> 10/12/2022, 3:44AM EST
+
+#### Notes
+
+> A new save is required.
+>
+> This is a complete rebuild of the list.
+
+### ADDED
+#### Bug Fixes and Optimizations
+- Deadly Poisoned Wine
+
+#### Gameplay Overhauls
+- Mutant Menagerie - Life Finds A Way
+
+#### Companions and Followers
+- It's Molly
+
+### UPDATED
+#### Bug Fixes and Optimizations
+- Community Fixes Merged
+
+### FIXED
+#### Atomic Warfare - Custom Add-ons
+- MCM Settings Presets not displaying
+
+---
+
+<details>
+<summary>Version 3.0.0</summary>
 
 #### Release Date
 

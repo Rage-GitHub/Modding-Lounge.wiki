@@ -15,39 +15,6 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 > This is a complete rebuild of the list.
 
 ### ADDED
-#### Bug Fixes and Optimizations
-- Deadly Poisoned Wine
-
-#### Gameplay Overhauls
-- Mutant Menagerie - Life Finds A Way
-
-#### Companions and Followers
-- It's Molly
-
-### UPDATED
-#### Bug Fixes and Optimizations
-- Community Fixes Merged
-
-### FIXED
-#### Atomic Warfare - Custom Add-ons
-- MCM Settings Presets not displaying
-
----
-
-<details>
-<summary>Version 3.0.0</summary>
-
-#### Release Date
-
-> 10/12/2022, 3:44AM EST
-
-#### Notes
-
-> A new save is required.
->
-> This is a complete rebuild of the list.
-
-### ADDED
 - Complete rebuild of the list
   - This update is a complete rebuild since I deleted the original modlist files, and that I also wanted to start fresh. This is ***NOT*** save safe with previous builds of the modlist so don't even think about it.
 - Winterized optional mode for the list

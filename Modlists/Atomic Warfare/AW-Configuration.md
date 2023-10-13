@@ -24,6 +24,12 @@ With the modlist, comes provided my own custom made preset for FallUI HUD. It is
 
 There are two options for this HUD, a Hardcore mode, which removes things like reticles, enemy dots on the compass, ammo counter, etc. and then there is the default one which is everything but stylized how I designed the HUD to look.
 
+### Winterized Settings
+
+If you choose to play on the Winterized mode of the list, you will be prompted to choose the type of temperature climate at the initial start of the game. You can chosoe any of the choices based on preference.
+
+For the next option, you will be prompt for the insulation type, and for this you will generally want the **Realistic Insulation [F4SE]** option.
+
 ## Custom Hotkeys
 
 The modlist comes shipped with native hotkeys enabled for Fallout 4 to provide completely custom functions and keybinds. The few hotkeys already provided are:

@@ -20,6 +20,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 #### Gameplay Overhauls
 - Mutant Menagerie - Life Finds A Way
+  - This is intentionally disabled on the Winterized mode, simply because all of the ambience and wildlife doesn't make much sense during winter time.
 
 #### Companions and Followers
 - It's Molly

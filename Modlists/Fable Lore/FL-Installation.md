@@ -39,7 +39,7 @@ In Steam, type `Creation Kit` in your Library, locate the one for Skyrim and ins
 
 ## Wabbajack Installation
 
-Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/SkyrimAE/mods/54871?tab=files) main file through the Wabbajack installer program.
+Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/73801?tab=files) main file through the Wabbajack installer program.
 
 I recommend using a folder structure similar to this:
 ```

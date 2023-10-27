@@ -37,3 +37,15 @@ The first, notable action is that the mouse wheel now adjusts the walk speed of 
 ### Campfire Keybinds
 
 The keys, `Z, X, C, and B` all control functions for Campfire.
+
+## Installing Your Own Mods
+
+If you wish to install your own mods, you must understand that you need knowledge and an understanding on conflict resolution and mod performance.
+
+The general rule of mod installation is to read the mod page, understand the instructions, make sure you're downloading the appropriate files and not downloading mods out of impulse. Consider each mod you look at and decide whether it is really worth installing, or avoiding.
+
+### Texture/Mesh Mods
+
+Avoid any 4K+ texture/high-poly mesh mods aside from the ones that have been SMIMed, or follow the standard Static Mesh Improvement Mod naming convention or process. These mods can tend to implement a large amount of vertices and triangles on meshes, causing the game to render an absurd amount of polygons in-game for minute objects.
+
+If you want to install new texture mods, keep them under 2K. Usually the only mods you would really want to install as 4K/8k are landscape mods and tree retexture mods.

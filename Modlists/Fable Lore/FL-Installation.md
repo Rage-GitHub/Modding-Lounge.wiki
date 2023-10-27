@@ -56,3 +56,6 @@ The Modlist contains all of the necessary files for Skyrim AE to function with r
 
 While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
 
+## Configuring Modlist
+
+Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Configuration) to configure any mod settings you may wish to tweak.

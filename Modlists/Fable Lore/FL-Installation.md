@@ -31,6 +31,12 @@ The only downside to this is that you will have to Clear each Root Builder build
 
 To simply make this change, go to the Root Builder plugin at the top of your Mod Organizer. Click **Root Builder > Root Builder**, then under **Mode** choose the USVFS + Links mode.
 
+### Installing the Creation Kit
+
+The Creation Kit is only necessary for my side of development, hence why it is required in the list. Nothing is needed to be done with it aside from installing it.
+
+In Steam, type `Creation Kit` in your Library, locate the one for Skyrim and install on the same drive as your Skyrim installation.
+
 ## Wabbajack Installation
 
 Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/SkyrimAE/mods/54871?tab=files) main file through the Wabbajack installer program.
@@ -49,6 +55,13 @@ Note that the installation of the Wabbajack Modlist ***REQUIRES*** to be install
 It is also highly recommended to ensure that your Skyrim AE installation is outside of any Windows Protected folders, I.E. **Program Files (x86)** and **Program Files**. Ideally, just simply install your games outside of your Windows installation drive.
 
 Optionally, once you've got the Modlist installed, you can add a shortcut to the executable file inside of the Mod Organizer installation to directly launch the Modlist every time.
+
+#### If you need a visual guide...
+
+Check out this video by [Skoldire](https://www.youtube.com/@Skoldire) that gives a brief and quick demonstration on installing any Wabbajack modlist through the program.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=B8rRYK5bN4I" target="_blank"><img src="https://i.ytimg.com/vi/B8rRYK5bN4I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCK5E0b3iHiBQEknJ6gTF6onUfpMA" 
+alt="Wabbajack Installation" width="1920" height="600" border="0" /></a>
 
 ### Building Root Files
 

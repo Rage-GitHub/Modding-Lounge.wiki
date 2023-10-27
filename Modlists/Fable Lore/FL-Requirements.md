@@ -7,6 +7,7 @@ This Modlist is built upon a specific set of requirements needed for the best ex
 - Clean Skyrim AE Install
 - All Skyrim AE DLC
 - All Skyrim AE Creation Club Content
+- Creation Kit from Steam
 
 ## Hardware Requirements
 

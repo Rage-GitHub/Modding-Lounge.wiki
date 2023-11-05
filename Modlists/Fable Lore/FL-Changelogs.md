@@ -6,7 +6,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ### Release Date
 
-> XX/XX/2023 @ X:XX EST
+> 11/4/2023 @ 9:17PM EST
 
 ### Notes
 

@@ -2,9 +2,60 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-### Version 3.0.1
+# Version 3.1.0
+### Release Date
 
-#### Release Date
+> X/XX/2022, X:XX EST
+
+### Notes
+
+> No new save is required.
+
+## ADDED
+### Core and Frameworks
+- RL_Recruit_Framework
+
+### Creatures and NPCs
+- Various Cut Content mods by [rsm000rsm](https://www.nexusmods.com/fallout4/users/38557970?tab=user+files)
+- Diverse Minutemen
+- Diverse Raiders
+- Diverse Gunners
+
+### Gameplay Tweaks
+- Varied Corpses
+
+### Gameplay Overhauls
+- Deadeye
+  - And corresponding patch for Munitions
+
+### Locations and Worldspaces
+- Caves Of The Commonwealth
+
+### Quest and Side Quests
+- Point Lookout
+- Point Lookout - Expressive Player
+
+## UPDATED
+### Core and Frameworks
+- Lighthouse Papyrus Extender
+
+### Patches
+- Better Locational Damage - RobCo Patch
+
+### Atomic Warfare - Custom Add-ons
+- Modlist Patches
+  - Forwarded changes from Diverse Minutemen and BLD
+
+## REMOVED
+### Animations and Skeletons
+- FalloutEmotions
+
+---
+
+<details>
+<summary>Version 3.0.1</summary>
+
+### Release Date
 
 > 10/13/2022, 7:00PM EST
 
@@ -34,7 +85,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - MCM Settings Presets not displaying
 
 ---
-
+</details>
 <details>
 <summary>Version 3.0.0</summary>
 

@@ -2,7 +2,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
-# Version 3.1.0
+# Version 3.1.1
 ### Release Date
 
 > X/XX/2022, X:XX EST
@@ -10,9 +10,33 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 ### Notes
 
 > No new save is required.
+> 
+> However, due to my mess-up with 3.1.0, I would recommend a new save if this starting to seem like an issue.
 
-## ADDED
-### Core and Frameworks
+## UPDATED
+### Atomic Warfare - Custom Add-ons
+- LOD Generation
+
+## REVISED
+### Creatures and NPCs
+- Mutant Menagerie installation
+
+---
+
+<details>
+<summary>Version 3.1.0</summary>
+
+# Version 3.1.0
+### Release Date
+
+> 11/7/2022, 5:23AM EST
+
+### Notes
+
+> No new save is required.
+
+## 
+### 
 - RL_Recruit_Framework
 
 ### Creatures and NPCs
@@ -51,7 +75,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - FalloutEmotions
 
 ---
-
+</details>
 <details>
 <summary>Version 3.0.1</summary>
 

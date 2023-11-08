@@ -13,6 +13,27 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 > 
 > However, due to my mess-up with 3.1.0, I would recommend a new save if this starting to seem like an issue.
 
+## REVISED
+### Creatures and NPCs
+- Mutant Menagerie
+  - Fixed missing texture installation file
+
+---
+
+<details>
+<summary>Version 3.1.1</summary>
+
+# Version 3.1.1
+### Release Date
+
+> 11/7/2023, 6:06PM EST
+
+### Notes
+
+> No new save is required.
+> 
+> However, due to my mess-up with 3.1.0, I would recommend a new save if this starting to seem like an issue.
+
 ## UPDATED
 ### Atomic Warfare - Custom Add-ons
 - LOD Generation
@@ -22,14 +43,14 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - Mutant Menagerie installation
 
 ---
-
+</details>
 <details>
 <summary>Version 3.1.0</summary>
 
 # Version 3.1.0
 ### Release Date
 
-> 11/7/2022, 5:23AM EST
+> 11/7/2023, 5:23AM EST
 
 ### Notes
 

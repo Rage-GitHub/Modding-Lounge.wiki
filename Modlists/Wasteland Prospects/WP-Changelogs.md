@@ -2,6 +2,27 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 
 ---
 
+# Version 2.0.1
+#### Release Date
+
+> 11/10/2023, 5:58AM EST
+
+#### Notes
+
+> No new save is required.
+
+## REVISED
+### Interface and HUD
+- Main and Pause Menu Overhaul
+    - Installation seemed to have broke somehow, reinstalled mod as is
+- Vanilla UI+
+    - Download link was broken and not pulling from the correct source
+
+---
+
+<details>
+<summary>Version 2.0.0</summary>
+
 # Version 2.0.0
 #### Release Date
 
@@ -185,3 +206,4 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 - VICE - Visuals Improved Content Expanded
 
 ---
+</details>

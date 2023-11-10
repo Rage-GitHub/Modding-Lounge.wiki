@@ -6,7 +6,7 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 
 #### Release Date
 
-> X/XX/2023, X:XX EST
+> 11/9/2023, 7:17PM EST
 
 #### Notes
 

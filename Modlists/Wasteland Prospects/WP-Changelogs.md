@@ -20,9 +20,6 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 
 ---
 
-<details>
-<summary>Version 2.0.0</summary>
-
 # Version 2.0.0
 #### Release Date
 
@@ -206,4 +203,3 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 - VICE - Visuals Improved Content Expanded
 
 ---
-</details>

@@ -2,6 +2,57 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 
 ---
 
+# Version 2.1.0
+#### Release Date
+
+> XX/XX/2023, XX:XX EST
+
+#### Notes
+
+> No new save is required.
+> 
+> However, you ***MUST*** follow the instructions for **uninstalling Walking Inertia** below before proceeding with a new save. Otherwise, create a new save.
+
+## ADDED
+### Interface and HUD
+- Consistent Pip-Boy Icons v5 - Extension
+- Consistent Pip-Boy Icons v5 - DLC's Items
+- Clockwork Vegas
+
+### Animations and Skeletons
+- FNV Clean Animations - 12.7mm Pistol
+- FNV Clean Animations - Grenades Pack
+
+### Models and Textures
+- Subtle Sandstorms
+
+### Major Gameplay Tweaks
+- Skill Practice PlusPlus
+
+### AI and Combat Tweaks
+- NPCs Sprint kNVSE - ESPless
+
+### Creatures and Animals
+- Decaying Ferals
+
+### Lighting and Weather
+- Afterglow -- Neon illumination
+
+## REVISED
+### Core and Frameworks
+- New Vegas Tick Fix
+    - Edited a setting in the INI to hopefully fix the prominent stuttering
+
+## REMOVED
+### Animations and Skeletons
+- Walking Inertia
+    - Before updating the modlist, and launching it, if you are in a current save, open the MCM menu, locate the Walking Inertia MCM menu, find the Uninstall button and click it. Save the game, then update the modlist and launch the save.
+
+---
+
+<details>
+<summary>Version 2.0.1 and 2.0.0</summary>
+
 # Version 2.0.1
 #### Release Date
 
@@ -203,3 +254,4 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 - VICE - Visuals Improved Content Expanded
 
 ---
+</details>

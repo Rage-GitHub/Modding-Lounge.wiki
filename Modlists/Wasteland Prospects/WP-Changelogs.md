@@ -5,7 +5,7 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 # Version 2.1.0
 #### Release Date
 
-> XX/XX/2023, XX:XX EST
+> 11/13/2023, 6:59PM EST
 
 #### Notes
 

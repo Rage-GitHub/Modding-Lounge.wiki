@@ -2,6 +2,25 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
 
 ---
 
+# Version 2.1.1
+#### Release Date
+
+> 11/10/2023, 5:58AM EST
+
+#### Notes
+
+> No new save is required.
+
+## REMOVED
+### Major Gameplay Tweaks
+- Skill Practice PlusPlus
+    - Mod is extremely broken in terms of balancing the game, and editing the config will not fix this.
+
+---
+
+<details>
+<summary>Version 2.1.0</summary>
+
 # Version 2.1.0
 #### Release Date
 
@@ -49,6 +68,7 @@ Here is the full comprehensive list of every change in Wasteland Prospects, allo
     - Before updating the modlist, and launching it, if you are in a current save, open the MCM menu, locate the Walking Inertia MCM menu, find the Uninstall button and click it. Save the game, then update the modlist and launch the save.
 
 ---
+</details>
 
 <details>
 <summary>Version 2.0.1 and 2.0.0</summary>

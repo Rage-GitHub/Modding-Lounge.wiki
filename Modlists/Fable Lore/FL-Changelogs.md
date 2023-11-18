@@ -2,8 +2,184 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
-# Version 3.1.0
+# Version 3.2.0
+### Release Date
 
+> 11/18/2023 @ X:XX EST
+
+### Notes
+
+> A new save is required.
+> 
+> Due to the removal of Redcap, as well as a few other mods, a new save is absolutely required. Many mods have also been added that may require a new update, so to be safe, it is best to make a new save.
+
+## ADDED
+### Bug Fixes and Optimizations
+- Vanilla Script (micro)Optimizations
+- Navigator - Navmesh Fixes
+
+### Interface and HUD
+- dMenu
+- Wheeler - Quick Action Wheel Of Skyrim
+- Hunter - A MHW Inspired Wheeler Reskin
+- WIO Wheeler Icons Overhaul
+- Custom Skills Menu
+- Oxygen Meter 2
+  - Deleted old version and swapped with this one
+
+### Animations and Skeletons
+- EVG Conditional Idles
+- Immersive Interactions - Animated Actions
+- Death Animations from Underdog Animations
+
+### Gameplay Tweaks
+- TK Dodge SE
+- TK Dodge RE
+- TDF Equipment Restriction
+- Simple Degradation - A Durability Mod
+- Hammer and Whetstone - Portable Tempering
+- Dirt and Blood - Dynamic Visual Effects
+- Rain Ash And Snow Shaders
+- Vampire Lords Can Fly (With Collision)
+- Slow Time Edit
+- Town Portal
+- GuardsTalk
+
+### Landscape and Environment
+- Natural Waterfalls - Dawnguard
+
+### SFX and Music
+- Immersive Sounds - Compendium
+- Audio Overhaul - Immersive Sounds Integration
+
+### Creatures and NPCs
+- Khajiit Character Creation Extended
+- Skin Feature Overlays
+- Wounds Overlays For RaceMenu
+- Female Makeup Suite
+- More realistic fur and antlers for wall Mounted Male Elks
+- Better Pelts and Hides
+  - Fixes issues with missing textures on Deer and Elk pelts/hides
+
+### Gameplay Overhauls
+- Realistic AI Detection
+- Aetherius - Starting Spells Addon
+- Aetherius - Lower Starting Skills Addon
+- Aetherius - NPC Spell Absorption Addon
+- Adamant - Smithing Addon
+- Simple Fishing Overhaul
+- Simple Fishing Overhaul - FLM Addon
+
+### Major Locations
+- The Great Cities - Resources
+- The Great Cities Series
+- Rob's Bug Fixes - TGC Solitude
+
+### Minor Locations
+- Spaghetti's Faction Halls - Fort Dawnguard
+- WINDSTAD
+- The Ruined Lookout
+- Wuth Rein - An ancient nordic hideout
+- Taarengrav Barrow
+- Morthal Barrow
+
+### Companions and Spouses
+- Sofia
+  - Along with **Sofia - Visual Overhaul** and **Sofia - Typo Grammar and Dialogue Fixes**
+
+### Quests and Expansions
+- Beyond Skyrim - Bruma
+- Beyond Skyrim - Bruma - Seasons of Bruma
+- Rebalancing Anniversary Edition - Quest Requirements
+  - And corresponding ECSS patch
+
+### Patches
+- Spaghetti's Great Towns AIO Patch Collection
+- Assorted Patches
+  - Adds a patch between Slow Time Edit and Stormcrown
+
+### Last Load and Overrides
+- Flat World Map Framework
+- Skyrim Paper Map by FreelanceCartography for FWMF
+
+### Fable Lore - Nude Characters
+- Caliente's Beautiful Bodies Enhancer
+  - And corresponding Cathedral - Armory patch
+- The New Gentleman
+
+### Fable Lore - ENB Shaders
+- ENB Input Disabler
+- Enhanced Volumetric Lighting and Shadows
+  - This should ***not*** be enabled with Community Shaders, it is placed under ENB Shaders because it works best with ENB
+- Sunglare disabler
+
+### Fable Lore - HDT-SMP
+- CBPC - Physics with Collisions
+- CBPC - Equipment Physics
+
+## UPDATED
+### Core and Framework
+- Capture Warmer
+
+### Interface and HUD
+- Security Overhaul SKSE - Add-ons
+
+### Models and Textures
+- Skyland AIO
+
+### Gameplay Overhauls
+- Scion - A Vampire Overhaul
+
+### Quests and Expansions
+- Leaps of Faith - A Misc Quest
+
+### Lighting and Weather
+- Azurite Weathers II
+
+### Last Load and Overrides
+- Alternate Perspective - Voiced Addon
+
+### Fable Lore - Community Shaders
+- Community Shaders
+  - And all accompanying add-ons
+
+### Fable Lore - ENB Shaders
+- Azurite Horizons ENB
+
+### Fable Lore - Custom Add-ons
+- LOD Data
+  - Rebuilt LOD information and data for latest version of the list
+- Gameplay Tweaks
+  - Regenerated for latest version of the list
+- Modlist Patch
+  - Regenerated for latest version of the list
+- MCM Recorder
+  - Included various new MCM settings changes
+
+## REVISED
+### Fable Lore - Custom Add-ons
+- Improved Alternate Conversation Camera Configuration
+  - A setting was causing the dialogue camera offset to reposition the camera to a SmoothCam offset, putting it near enough behind the character 
+
+## REMOVED
+### Interface and HUD
+- Oxygen Meter
+
+### Minor Locations
+- An Abstract Skyrim - Whiterun
+
+### Companions and Spouses
+- Redcap the Riekling
+
+### Quests and Expansions
+- ezPG
+
+---
+
+<details>
+<summary>Version 3.1.0</summary>
+
+# Version 3.1.0
 ### Release Date
 
 > 11/4/2023 @ 9:17PM EST
@@ -193,7 +369,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
   - Config was setup incorrectly, essentially removing winter variants of pine trees
 
 ---
-
+</details>
 <details>
 <summary>Version 3.0.0</summary>
 

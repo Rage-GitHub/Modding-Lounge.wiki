@@ -44,6 +44,13 @@ It is also highly recommended to ensure that your Fallout 4 installation is outs
 
 Optionally, once you've got the Modlist installed, you can add a shortcut to the executable file inside of the Mod Organizer installation to directly launch the Modlist every time.
 
+#### If you need a visual guide...
+
+Check out this video by [Skoldire](https://www.youtube.com/@Skoldire) that gives a brief and quick demonstration on installing any Wabbajack modlist through the program.
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=B8rRYK5bN4I" target="_blank"><img src="https://i.ytimg.com/vi/B8rRYK5bN4I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCK5E0b3iHiBQEknJ6gTF6onUfpMA" 
+alt="Wabbajack Installation" width="1920" height="600" border="0" /></a>
+
 ### Changing INI Core Count Variable
 
 There is a core count variable called `iNumHWThreads=6` set within the **Fallout4Custom.ini** file under the `[General]` section. Change this value to the amount of PHYSICAL cores your have, I.E. if it's a 6 Core 12 Thread CPU, you set the value to 6 and not 12. 

@@ -25,12 +25,6 @@ The benefits of this are as follows:
 - Installation of root mods like any other normal mod installation through Mod Organizer
 - Simple enabling/disabling of root mods for further compatibility amongst other Modlists
 
-The only downside to this is that you will have to Clear each Root Builder build every time you wish to switch to another Modlist. However if you're jumping Modlist to Modlist every day, you may as well settle down and build your own.
-
-***If*** you would like to prevent this and go another step up, you can change the way Root Builder actually handles these files so you do not have to do this every time. This is not recommended, but will suffice if you wish to do so.
-
-To simply make this change, go to the Root Builder plugin at the top of your Mod Organizer. Click **Root Builder > Root Builder**, then under **Mode** choose the USVFS + Links mode.
-
 ### Installing the Creation Kit
 
 The Creation Kit is only necessary for my side of development, hence why it is required in the list. Nothing is needed to be done with it aside from installing it.
@@ -62,12 +56,6 @@ Check out this video by [Skoldire](https://www.youtube.com/@Skoldire) that gives
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=B8rRYK5bN4I" target="_blank"><img src="https://i.ytimg.com/vi/B8rRYK5bN4I/hq720.jpg?sqp=-oaymwEcCOgCEMoBSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCK5E0b3iHiBQEknJ6gTF6onUfpMA" 
 alt="Wabbajack Installation" width="1920" height="600" border="0" /></a>
-
-### Building Root Files
-
-The Modlist contains all of the necessary files for Skyrim AE to function with root files, such as SKSE, ENBSeries, etc.
-
-While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
 
 ## Configuring Modlist
 

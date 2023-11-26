@@ -2,6 +2,56 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.1
+### Release Date
+
+> 11/26/2023 @ 1:07AM EST
+
+### Notes
+
+> No new save is required.
+
+## ADDED
+### Interface and HUD
+- Sovngarde - A Nordic Font
+- Dear Diary Dark Mode
+- Untarnished UI
+
+### Animations and Skeletons
+ - Animated Potions
+ - Animated Ingredients
+ - Animated Interactions And Idles
+
+### Gameplay Tweaks
+- Spoiled Goods
+
+### Gameplay Overhauls
+- Arrow Recovery System Overhaul
+
+### Minor Locations
+- Solitude Clock Tower
+- Solitude Clock Tower - Glow Addon
+- Immersive Shortcuts
+
+### Patches
+- Eating Animations - Patch Collection
+- Yes Im Sure - Completionist Patch
+- Sorcerer Patch Page
+
+## UPDATED
+### Gameplay Overhauls
+- Apothecary - An Alchemy Overhaul
+
+## REVISED
+### Models and Textures
+- Skyland AIO Position
+  - Adjusted Skyland AIO, as it was overwriting some other mods that shouldn't have been, I.E. Whiterun Parallax
+
+---
+</details>
+<details>
+<summary>Version 3.2.0</summary>
+
 # Version 3.2.0
 ### Release Date
 
@@ -175,7 +225,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 - ezPG
 
 ---
-
+</details>
 <details>
 <summary>Version 3.1.0</summary>
 

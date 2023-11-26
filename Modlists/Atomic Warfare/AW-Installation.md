@@ -25,12 +25,6 @@ The benefits of this are as follows:
 - Installation of root mods like any other normal mod installation through Mod Organizer
 - Simple enabling/disabling of root mods for further compatibility amongst other Modlists
 
-The only downside to this is that you will have to Clear each Root Builder build every time you wish to switch to another Modlist. However if you're jumping Modlist to Modlist every day, you may as well settle down and build your own.
-
-***If*** you would like to prevent this and go another step up, you can change the way Root Builder actually handles these files so you do not have to do this every time. This is not recommended, but will suffice if you wish to do so.
-
-To simply make this change, go to the Root Builder plugin at the top of your Mod Organizer. Click **Root Builder > Root Builder**, then under **Mode** choose the USVFS + Links mode.
-
 ## Wabbajack Installation
 
 Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/fallout4/mods/54871?tab=files) main file through the Wabbajack installer program.
@@ -49,12 +43,6 @@ Note that the installation of the Wabbajack Modlist ***REQUIRES*** to be install
 It is also highly recommended to ensure that your Fallout 4 installation is outside of any Windows Protected folders, I.E. **Program Files (x86)** and **Program Files**. Ideally, just simply install your games outside of your Windows installation drive.
 
 Optionally, once you've got the Modlist installed, you can add a shortcut to the executable file inside of the Mod Organizer installation to directly launch the Modlist every time.
-
-### Building Root Files
-
-The Modlist contains all of the necessary files for Fallout 4 to function with root files, such as F4SE, ENBSeries, etc.
-
-While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
 
 ### Changing INI Core Count Variable
 

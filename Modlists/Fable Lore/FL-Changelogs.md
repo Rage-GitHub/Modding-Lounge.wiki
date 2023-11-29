@@ -2,6 +2,57 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.2
+### Release Date
+
+> 11/28/2023 @ 11:16PM EST
+
+### Notes
+
+> No new save is required.
+
+## ADDED
+### Interface and HUD
+- Skyrim Souls RE - Updated
+
+### Models and Textures
+- Enhanced Blood Textures
+- Windmills have Windows
+- Drengin's Blue Palace - Mesh Only Replacer
+
+### Gameplay Tweaks
+- Auto Read Notes
+- Scared of Shootings - NPCs react to aiming bows
+
+### SFX and Music
+- The Night Mother Revoiced
+- The Black Door Revoiced
+- Ghostly Helgi
+
+### Creatures and NPCs
+- Falmer Overhaul - New models and textures
+- Infinite Dragon Variants
+- Dynamic Random Dragons
+
+### Minor Locations
+- Tel Mithryn Overhaul - Exterior and Interior Improvements
+
+### Player Homes and Settlements
+- Leaf Fall Farm Player Home
+
+### Patches
+- lilebonymace's patches
+
+## REVISED
+### Interface and HUD
+- Untarnished UI
+  - Corrected mod installation to be proper
+
+---
+
+<details>
+<summary>Version 3.2.1</summary>
+
 # Version 3.2.1
 ### Release Date
 

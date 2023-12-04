@@ -2,6 +2,76 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.3
+### Release Date
+
+> 12/3/2023 @ 11:08PM EST
+
+### Notes
+
+> No new save is required.
+> 
+> Re-run the MCM Recorder preset in the MCM menu to apply all new settings.
+
+## ADDED
+### Core and Framework
+- Headpart Whitelist
+
+### Interface and HUD
+- Description Framework
+- Vanilla Item Descriptions
+
+### Models and Textures
+- Unique Armors and Weapons Retexture SE
+
+### Gameplay Tweaks
+- Training Dummies Provide XP
+- No Disarm (Unequip Instead)
+
+### Weapons and Apparel
+- Simple Wearable Lanterns
+- Simple Wearable Lanterns Fixes
+
+### Major Locations
+- Spaghetti's Faction Halls - Castle Volkihar
+
+### Quests and Expansions
+- SIRENROOT - Deluge of Deceit
+
+### Fable Lore - HDT-SMP
+- HDT-SMP for Cloaks and Capes
+- SPID-ified - HDT-SMP for Cloaks and Capes
+
+## UPDATED
+### Models and Textures
+- Skyland Bits and Bobs - A Clutter Overhaul
+
+### Gameplay Tweaks
+- Auto Read Notes
+- Dirt and Blood - Dynamic Visual Effects
+- Skyrim's Got Talent - Improve As a Bard
+
+### Gameplay Overhauls
+- Apothecary - An Alchemy Overhaul
+- Stormcrown - A Shout Overhaul
+- Thaumaturgy - An Enchanting Overhaul
+- Simple Hunting Overhaul
+- Simple Fishing Overhaul - FLM Addon
+
+### Mod Organizer 2
+- Mod Organizer 2
+
+### Fable Lore - Nude Characters
+- The New Gentleman
+
+### Fable Lore - Custom Add-ons
+- Universal Patch Installer
+
+---
+
+<details>
+<summary>Version 3.2.2</summary>
+
 # Version 3.2.2
 ### Release Date
 
@@ -49,7 +119,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
   - Corrected mod installation to be proper
 
 ---
-
+</details>
 <details>
 <summary>Version 3.2.1</summary>
 

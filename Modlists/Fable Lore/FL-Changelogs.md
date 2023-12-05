@@ -2,6 +2,25 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.4
+### Release Date
+
+> 12/4/2023 @ 8:20PM EST
+
+### Notes
+
+> No new save is required.
+
+## REVISED
+### Mod Organizer 2
+- Root Builder
+  - Revised the plugin with Kezyma and got an issue resolved with the plugin not recognizing bracketed mods, and updated to 5.0.2.
+
+---
+
+<details>
+<summary>Version 3.2.3</summary>
+
 # Version 3.2.3
 ### Release Date
 
@@ -68,7 +87,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 - Universal Patch Installer
 
 ---
-
+</details>
 <details>
 <summary>Version 3.2.2</summary>
 

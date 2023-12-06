@@ -2,6 +2,64 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
+# Version 3.1.2
+### Release Date
+
+> 11/7/2023, 6:06PM EST
+
+### Notes
+
+> No new save is required.
+> 
+> Note that starting with this update, the version numbering for the modlist will change to a more appropriate versioning scheme.
+> 
+> To detail this, the first digit will be the major version, I.E. if the list gets a complete rebuild. The second digit is whether a new save is required and the third being any update that adds/removes/updates content or general fixes.
+
+## ADDED
+### Creatures and NPCs
+- Diverse Triggermen
+- Diverse Trappers
+- Diverse Brotherhood of Steel
+- Diverse Children of Atom
+- Diverse Railroad
+- Cut Content - Female Wastelander
+- Cut Content - Atom Cat
+- Cut Content - Casey
+- Cut Content - Eddie Lipkis
+- Cut Content - The Fisherman
+
+### User Interface & HUD
+- Companion Affinity Pip-Boy Tab
+- Fire Rate Shows RPM
+
+### Gameplay Tweaks
+- XP Leveling Linearised-ish
+- No Level Scaling
+- Easier Crouched Steadying
+
+## UPDATED
+### Bug Fixes and Optimizations
+- Community Fixes Merged
+
+### Mod Organizer 2
+- Mod Organizer 2
+- Root Builder
+- Profile Sync
+
+## REVISED
+### Atomic Warfare - Custom Add-ons
+- Custom Hotkeys
+  - Adjusted max speed from 110 to 90
+
+## REMOVED
+### Patches
+- Community Fixes Merged - BPA Redux Patch
+
+---
+
+<details>
+<summary>Version 3.1.1a</summary>
+
 # Version 3.1.1a
 ### Release Date
 
@@ -19,7 +77,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
   - Fixed missing texture installation file
 
 ---
-
+</details>
 <details>
 <summary>Version 3.1.1</summary>
 

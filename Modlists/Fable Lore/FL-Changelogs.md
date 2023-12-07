@@ -2,6 +2,54 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.5
+### Release Date
+
+> 12/7/2023 @ 8:20PM EST
+
+### Notes
+
+> No new save is required.
+> 
+> The installation instructions have changed and require you to reread them to ensure a proper installation of the modlist is done.
+
+## ADDED
+### Bug Fixes and Optimizations
+- SSE FPS Stabilizer
+
+### Gameplay Tweaks
+- Ideal NPC Bumping
+
+## UPDATED
+### Core and Frameworks
+- Object Categorization Framework
+
+### Interface and HUD
+- Vanilla Item Descriptions
+
+### Mod Organizer 2
+- Modlist Installation
+  - Included a stock game folder to retain 1.6.640 game files, so there are no present issues with the new update and playing the modlist
+
+## REVISED
+### Interface and HUD
+- Skyrim Souls RE - Updated
+  - Disabled functionality in Custom menus to prevent issues between this and Alternate Perspective
+- Untarnished UI
+  - Fixed loading screen option
+
+## REMOVED
+### Fable Lore - ENB Shaders
+- ENB Extender for Skyrim
+- KiLoader for Skyrim
+- Silent Horizons 2 - Shader Core
+- Azurite Horizons ENB
+
+---
+
+<details>
+<summary>Version 3.2.4</summary>
+
 # Version 3.2.4
 ### Release Date
 
@@ -17,7 +65,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
   - Revised the plugin with Kezyma and got an issue resolved with the plugin not recognizing bracketed mods, and updated to 5.0.2.
 
 ---
-
+</details>
 <details>
 <summary>Version 3.2.3</summary>
 

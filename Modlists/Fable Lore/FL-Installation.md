@@ -8,14 +8,12 @@ The way this Modlist manages direct root game files and mod files is by implemen
 
 ### Cleaning Game Files
 
-1. Begin by (re)installing Skyrim AE, with all of the DLC.
-2. After that, locate your MyGames SkyrimAE folder and delete all of the provided INIs inside of there.
-    1. You can ignore this if you have other Modlists and instead make the INIs profile-specific
-3. Launch the game via the Steam launcher to generate new INI files.
+1. Begin by (re)installing Skyrim AE, with all of the DLC and Creation Club content.
+    1. Open up Skyrim SE through Steam, on version 1.6.1130, locate the Creations menu and install all Creation Club content. (You can easily do this by hitting O and clicking the Download All Creation Club button)
 
 ### Concerns for Default Game FIles
 
-As many of you may be aware, many Wabbajack Modlists utilize a feature called Stock Game that prevents Modlists from overwriting the main directory of your game installation so you can simultaneously install multiple Modlists at once. This Modlist does not do that, instead it uses a plugin called **Root Builder**.
+As many of you may be aware, many Wabbajack Modlists utilize a feature called Stock Game. Fable Lore does utilize this, but only as a way to maintain the original 1.6.640 version of the game files. However, a plugin called **Root Builder** is used directly in MO2 to manage ENBs and other root mods with ease like any other mod.
 
 What **Root Builder** is, is it's a plugin that allows root directed files such as SKSE, ENBSeries, etc. to be directly or virtually implemented into the game folder without actually having to install it directly.
 
@@ -29,18 +27,18 @@ The benefits of this are as follows:
 
 The Creation Kit is only necessary for my side of development, hence why it is required in the list. Nothing is needed to be done with it aside from installing it.
 
-In Steam, type `Creation Kit` in your Library, locate the one for Skyrim and install on the same drive as your Skyrim installation.
+In Steam, type `Creation Kit` in your Library, locate the one for Skyrim Special Edition and install on the same drive as your Skyrim installation.
 
 ## Wabbajack Installation
 
-Download and install the Modlist via the [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/73801?tab=files) main file through the Wabbajack installer program.
+Download and install the Modlist installation file from [Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/73801?tab=files) or through the Wabbajack program.
 
 I recommend using a folder structure similar to this:
 ```
-Wabbajack (Make This)
+C:\Wabbajack (Make This)
 ┗ Downloads (Make This)
 ┗ Modlists (Make This)
-  ┗ Fable Lore (Automatically Made by Wabbajack) 
+  ┗ Fable Lore (Make This)
     ┗ (Wabbajack Files Will Download Here)
 ```
 

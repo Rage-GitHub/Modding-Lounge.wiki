@@ -4,7 +4,7 @@ This Modlist is built upon a specific set of requirements needed for the best ex
 
 ### Modlist Requirements
 
-- Clean Skyrim AE Install
+- Clean 1.6.1130 Skyrim AE Install
 - All Skyrim AE DLC
 - All Skyrim AE Creation Club Content
 - Creation Kit from Steam

@@ -5,7 +5,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 # Version 3.2.5
 ### Release Date
 
-> 12/7/2023 @ 8:20PM EST
+> 12/7/2023 @ 7:21AM EST
 
 ### Notes
 

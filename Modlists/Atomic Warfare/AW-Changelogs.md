@@ -5,7 +5,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 # Version 3.2.0
 ### Release Date
 
-> 12/5/2023, 11:58PM EST
+> 12/12/2023, 7:06AM EST
 
 ### Notes
 

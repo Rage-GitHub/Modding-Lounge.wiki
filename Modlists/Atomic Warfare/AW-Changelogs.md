@@ -2,6 +2,72 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
+# Version 3.2.0
+### Release Date
+
+> 12/5/2023, 11:58PM EST
+
+### Notes
+
+> A new save is required.
+> 
+> Due to the new addition of the Gameplay Tweaks custom add-on, a new save is required. The reason being is that since all NPC data is baked into your save, no new data changes will propagate.
+
+## ADDED
+### Core and Frameworks
+- PipSaver
+
+### Bug Fixes and Optimizations
+- Flashlight Stealth Fix
+
+### Creatures and NPCs
+- Diverse Operators
+- Diverse Pack
+- Diverse Disciples
+
+### User Interface and HUD
+- Dynamic Smudged Screens - PipSaver
+- PipboyTabs
+
+### Gameplay Tweaks
+- Hold to Sprint or Crouch
+- Less Power Armor Frames
+
+### Weather and Lighting
+- Natural and Atmopsheric Commonwealth 10
+- Natural and Atmopsheric Commonwealth 10 - Tweaks
+- Natural and Atmopsheric Commonwealth 10 - MCM Settings Menu
+
+### ENB and Presets
+- Natural and Atmopsheric Commonwealth 10 - ENB Preset
+
+## UPDATED
+### Overrides and Alternate Starts
+- Previsibines Repair Pack - Updates
+
+### Mod Organizer 2
+- Root Builder
+  - Updated and corrected Root Builder installation to 5.0.3
+
+## REMOVED
+### Gameplay Overhauls
+- SCOURGE
+  - Replaced by the new Gameplay Tweaks custom add-on made specifically for the list
+- DirectHit
+  - Replaced by the new Gameplay Tweaks custom add-on made specifically for the list
+
+### Guns and Melee Weapons
+- Handmade Rocket Rifle
+
+### Weather and Lighting
+- Vivid Weathers
+- True Storms
+
+---
+
+<details>
+<summary>Version 3.1.2</summary>
+
 # Version 3.1.2
 ### Release Date
 
@@ -56,7 +122,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - Community Fixes Merged - BPA Redux Patch
 
 ---
-
+</details>
 <details>
 <summary>Version 3.1.1a</summary>
 

@@ -35,4 +35,4 @@ These are specifications from my personal rig to give you a general idea of what
 
 ## Installing the Modlist
 
-Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Installation) to configure any mod settings you may wish to tweak.
+Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/FL-Installation) to install the modlist.

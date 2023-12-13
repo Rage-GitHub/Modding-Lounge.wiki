@@ -70,3 +70,7 @@ If you wish to prevent this, simply add `[NoDelete]` to the beginning of any mod
 You may notice many mods are disabled or plugins are disabled, all of this is ***INTENTIONAL***. Anything in the list that is shipped by default, is meant to be this way, simply because of the optional Winterized profile.
 
 If there are concerns for mods that you think should be enabled, or seem wrong, please send a message in the Discord server explaining what you think is wrong.
+
+## Configuring Modlist
+
+Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/AW-Configuration) to configure any mod settings you may wish to tweak.

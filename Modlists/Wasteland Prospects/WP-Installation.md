@@ -73,3 +73,7 @@ Optionally, once you've got the Modlist installed, you can add a shortcut to the
 The Modlist contains all of the necessary files for Fallout: New Vegas to function with root files, such as NVSE, ENBSeries, etc.
 
 While building root files manually is not necessary, it helps prevents any hiccups with Root Builder that may cause files to linger after closing the game. This way, it recognizes what needs to be removed when closing the game.
+
+## Configuring Modlist
+
+Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/WP-Configuration) to configure any mod settings you may wish to tweak.

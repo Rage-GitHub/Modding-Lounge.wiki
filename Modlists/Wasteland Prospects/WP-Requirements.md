@@ -30,3 +30,7 @@ These are specifications from my personal rig to give you a general idea of what
 | CPU | AMD Ryzen 9 5900X 12-Core x 2 |
 | RAM | Corsair Vengeance RGB PRO 32GB DDR4 |
 | Storage | 1TB NVMe M.2 SSD |
+
+## Installing the Modlist
+
+Once all the above is finished, go ahead and move onto the [next page](https://github.com/Rage-GitHub/Modding-Lounge/wiki/WP-Installation) to configure any mod settings you may wish to tweak.

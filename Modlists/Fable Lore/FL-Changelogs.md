@@ -22,6 +22,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 - Dynamic Campsites
 
 ### Creatures and NPCs
+- Children of the Hist
 - Better Argonian Horns
 
 ### Minor Locations

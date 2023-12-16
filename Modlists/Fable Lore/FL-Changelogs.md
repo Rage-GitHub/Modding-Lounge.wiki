@@ -2,6 +2,64 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 
 ---
 
+# Version 3.2.6
+### Release Date
+
+> 12/15/2023 @ 11:40PM EST
+
+### Notes
+
+> No new save is required.
+
+## ADDED
+### Core and Frameworks
+- Backported Extended ESL Support
+
+### Bug Fixes and Optimizations
+- Fix NPC Permablock
+
+### Gameplay Tweaks
+- Dynamic Campsites
+
+### Creatures and NPCs
+- Better Argonian Horns
+
+### Minor Locations
+- Snazzy Interiors - Morthal Falion's House
+
+### Lighting and Weather
+- Azurite Mists
+
+## UPDATED
+### Bug Fixes and Optimizations
+- Script Optimization and Fixes Compilation
+  - This should also fix the bug brawl issue that was somehow reintroduced into the modlist
+
+## REVISED
+### Last Load and Overrides
+- Skyrim Paper Map by FreelanceCartography for FWMF
+  - Reinstalled the mod, to hopefully fix the issue with no map showing up as well as adjusting position in modlist to prevent any overwrites
+
+### Fable Lore - Custom Add-ons
+- Gameplay Tweaks Add-on
+  - Adusted tweaks for Sofia to be more tame, along with other NPCs in Sofias mod to not have absurd levels
+  - Adjusted race default stats to be more appropriate for the races origins, new values are as follows:
+    - Imperial: 90/90/90
+    - Orc: 120/70/80
+    - Redguard: 90/110/70
+    - Nord: 100/100/70
+    - High Elf: 70/80/120 
+    - Breton: 80/80/110 
+    - Dark Elf: 80/90/100 
+    - Khajiit: 80/120/70 
+    - Argonian: 100/80/90 
+    - Wood Elves: 80/100/90
+
+---
+
+<details>
+<summary>Version 3.2.5</summary>
+
 # Version 3.2.5
 ### Release Date
 
@@ -46,7 +104,7 @@ Here is the full comprehensive list of every change in Fable Lore, allowing you 
 - Azurite Horizons ENB
 
 ---
-
+</details>
 <details>
 <summary>Version 3.2.4</summary>
 

@@ -2,6 +2,49 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 
 ---
 
+# Version 3.2.1
+### Release Date
+
+> 1/22/2024, 8:50PM EST
+
+### Notes
+
+> No new save is required.
+
+## ADDED
+### Core and Frameworks
+- Scaleform Copy Paste
+
+### Bug Fixes and Optimizations
+- Fort Hagen Prydwen Flyover Fix
+
+### Animations and Skeletons
+- Animated World
+
+### Gameplay Tweaks
+- Manual Reload - F4SE
+- Brahmin Tipping Redux
+
+### Locations and Worldspaces
+- Detailed Bunkers
+
+### Atomic Warfare - Optional Mods
+- Uneducated Shooter - QE Leaning and Gun Inertia
+
+## UPDATED
+### Mod Organizer 2
+- Profile Sync Plugin
+
+## REVISED
+### Atomic Warfare - Custom Add-ons
+- MCM Settings
+  - Updated and included new MCM settings to preset
+
+---
+
+<details>
+<summary>Version 3.2.0</summary>
+
 # Version 3.2.0
 ### Release Date
 
@@ -64,7 +107,7 @@ Here is the full comprehensive list of every change in Atomic Warfare, allowing 
 - True Storms
 
 ---
-
+</details>
 <details>
 <summary>Version 3.1.2</summary>
 

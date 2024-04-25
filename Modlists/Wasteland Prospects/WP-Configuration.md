@@ -1,0 +1,1 @@
+# [Documentation has been moved, please see the website for all installation and configuration instructions.](https://moddinglounge.com/wasteland-prospects/configuration/)
